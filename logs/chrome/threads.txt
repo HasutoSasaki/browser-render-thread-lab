@@ -1,0 +1,226 @@
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 72664   ??    0.1 S    47T   0:00.69   0:00.62 /Applications/Google Chrome.app/Contents/MacOS/Google Chrome --user-data-dir=/tmp/brtl-chrome --no-first-run http://localhost:8787/?delay=6000&block=20000
+              72664         0.0 S     4T   0:00.01   0:00.01 
+              72664         0.0 S     4T   0:00.00   0:00.01 
+              72664         0.0 S    31T   0:00.00   0:00.00 
+              72664         0.0 S     4T   0:00.01   0:00.02 
+              72664         0.0 S     4T   0:00.00   0:00.00 
+              72664         0.0 S    47T   0:00.02   0:00.02 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.09   0:00.03 
+              72664         0.0 S    47T   0:00.00   0:00.00 
+              72664         0.0 S    47T   0:00.00   0:00.00 
+              72664         0.0 S     4T   0:00.02   0:00.00 
+              72664         0.0 S    37T   0:00.03   0:00.01 
+              72664         0.0 S    47T   0:00.02   0:00.03 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.01   0:00.01 
+              72664         0.0 S    37T   0:00.02   0:00.01 
+              72664         0.0 S    37T   0:00.01   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.01   0:00.02 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S     4T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+              72664         0.0 S     4T   0:00.03   0:00.04 
+              72664         0.0 S     4T   0:00.00   0:00.00 
+              72664         0.0 S    31T   0:00.00   0:00.00 
+              72664         0.0 S    37T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 72681   ??    1.6 S    47T   0:00.13   0:00.35 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/157.0.8103.52/Helpers/Google Chrome Helper (Aperitif).app/Contents/MacOS/Google Chrome Helper (Aperitif) --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/tmp/brtl-chrome --gpu-preferences=WAAAAAAAAACgAAACAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --metrics-shmem-handle=1752395122,r,14230795487372379418,1445336016730610589,262144 --field-trial-handle=1718379636,r,6267720530299893181,6574174850945970571,262144 --variations-seed-version=20261109-090103.868000-production --pseudonymization-salt-handle=1935764596,r,7351121409230987745,7322703993202185203,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=16
+              72681         0.0 S    37T   0:00.00   0:00.00 
+              72681         0.0 S    37T   0:00.00   0:00.00 
+              72681         0.0 S    37T   0:00.00   0:00.00 
+              72681         0.0 S    37T   0:00.00   0:00.00 
+              72681         0.0 S    37T   0:00.00   0:00.00 
+              72681         0.0 S    37T   0:00.01   0:00.01 
+              72681         0.0 S    47T   0:00.00   0:00.00 
+              72681         0.0 S    47T   0:00.00   0:00.00 
+              72681         0.0 S     4T   0:00.00   0:00.00 
+              72681         0.3 S    47T   0:00.02   0:00.02 
+              72681         1.9 S    47T   0:00.02   0:00.12 
+              72681         0.0 S    47T   0:00.00   0:00.00 
+              72681         0.0 S    54R   0:00.01   0:00.01 
+              72681         0.0 S    37T   0:00.02   0:00.01 
+              72681         0.0 S    37T   0:00.00   0:00.00 
+              72681         0.0 S    37T   0:00.00   0:00.00 
+              72681         0.0 S    37T   0:00.00   0:00.00 
+              72681         0.0 S    37T   0:00.00   0:00.00 
+              72681         0.0 S    37T   0:00.00   0:00.00 
+              72681         0.0 S    37T   0:00.00   0:00.00 
+              72681         0.0 S    37T   0:00.00   0:00.00 
+              72681         0.0 S    37T   0:00.00   0:00.00 
+              72681         0.0 S    31T   0:00.04   0:00.01 
+              72681         0.0 S    20T   0:00.01   0:00.00 
+              72681         0.0 S    31T   0:00.00   0:00.00 
+              72681         0.1 S    54R   0:00.00   0:00.01 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 72682   ??    0.0 S    47T   0:00.02   0:00.03 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/157.0.8103.52/Helpers/Google Chrome Helper (Aperitif).app/Contents/MacOS/Google Chrome Helper (Aperitif) --type=utility --utility-sub-type=network.mojom.NetworkService --lang=ja --service-sandbox-type=network --user-data-dir=/tmp/brtl-chrome --shared-files --metrics-shmem-handle=1752395122,r,18317326504732508006,11795276757749189952,524288 --field-trial-handle=1718379636,r,6267720530299893181,6574174850945970571,262144 --variations-seed-version=20261109-090103.868000-production --pseudonymization-salt-handle=1935764596,r,7351121409230987745,7322703993202185203,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=28
+              72682         0.0 S    31T   0:00.00   0:00.00 
+              72682         0.0 S    37T   0:00.00   0:00.00 
+              72682         0.0 S    37T   0:00.00   0:00.00 
+              72682         0.0 S    37T   0:00.00   0:00.00 
+              72682         0.0 S    37T   0:00.01   0:00.00 
+              72682         0.0 S    47T   0:00.00   0:00.00 
+              72682         0.0 S    47T   0:00.00   0:00.00 
+              72682         0.0 S     4T   0:00.00   0:00.00 
+              72682         0.0 S    37T   0:00.04   0:00.03 
+              72682         0.0 S    37T   0:00.00   0:00.00 
+              72682         0.0 S    37T   0:00.00   0:00.00 
+              72682         0.0 S    37T   0:00.00   0:00.00 
+              72682         0.0 S    37T   0:00.00   0:00.00 
+              72682         0.0 S     4T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 72683   ??    0.0 S    47T   0:00.02   0:00.02 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/157.0.8103.52/Helpers/Google Chrome Helper (Aperitif).app/Contents/MacOS/Google Chrome Helper (Aperitif) --type=utility --utility-sub-type=storage.mojom.StorageService --lang=ja --service-sandbox-type=service --user-data-dir=/tmp/brtl-chrome --shared-files --metrics-shmem-handle=1752395122,r,5422406385527022383,10497034046979577271,524288 --field-trial-handle=1718379636,r,6267720530299893181,6574174850945970571,262144 --variations-seed-version=20261109-090103.868000-production --pseudonymization-salt-handle=1935764596,r,7351121409230987745,7322703993202185203,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=44
+              72683         0.0 S    31T   0:00.00   0:00.00 
+              72683         0.0 S    37T   0:00.00   0:00.00 
+              72683         0.0 S    37T   0:00.00   0:00.00 
+              72683         0.0 S    37T   0:00.00   0:00.00 
+              72683         0.0 S    37T   0:00.00   0:00.00 
+              72683         0.0 S    47T   0:00.00   0:00.00 
+              72683         0.0 S    47T   0:00.00   0:00.00 
+              72683         0.0 S     4T   0:00.00   0:00.00 
+              72683         0.0 S    37T   0:00.00   0:00.00 
+              72683         0.0 S    37T   0:00.00   0:00.00 
+              72683         0.0 S    37T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 72684   ??    0.0 S    46T   0:00.04   0:00.06 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/157.0.8103.52/Helpers/Google Chrome Helper (Aperitif Alerts).app/Contents/MacOS/Google Chrome Helper (Aperitif Alerts) --type=utility --utility-sub-type=mac_notifications.mojom.MacNotificationProvider --lang=ja --service-sandbox-type=none --message-loop-type-ui --user-data-dir=/tmp/brtl-chrome --shared-files --metrics-shmem-handle=1752395122,r,11755445016598016411,15877319843651045624,524288 --field-trial-handle=1718379636,r,6267720530299893181,6574174850945970571,262144 --variations-seed-version=20261109-090103.868000-production --pseudonymization-salt-handle=1935764596,r,7351121409230987745,7322703993202185203,4 --trace-process-track-uuid=3190708990997080739
+              72684         0.0 S    37T   0:00.00   0:00.00 
+              72684         0.0 S    37T   0:00.00   0:00.00 
+              72684         0.0 S    20T   0:00.00   0:00.00 
+              72684         0.0 S    46T   0:00.00   0:00.00 
+              72684         0.0 S    37T   0:00.00   0:00.00 
+              72684         0.0 S    37T   0:00.00   0:00.00 
+              72684         0.0 S    46T   0:00.00   0:00.00 
+              72684         0.0 S    46T   0:00.00   0:00.00 
+              72684         0.0 S     4T   0:00.00   0:00.00 
+              72684         0.0 S    37T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 72705   ??    0.0 S     4T   0:00.07   0:00.14 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/157.0.8103.52/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --top-chrome-webui --user-data-dir=/tmp/brtl-chrome --lang=ja --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=6 --launch-time-ticks=1086425517866 --shared-files --metrics-shmem-handle=1752395122,r,11051329766840639953,1197660193899580574,1572864 --field-trial-handle=1718379636,r,6267720530299893181,6574174850945970571,262144 --variations-seed-version=20261109-090103.868000-production --pseudonymization-salt-handle=1935764596,r,7351121409230987745,7322703993202185203,4 --trace-process-track-uuid=3190708991934122588 --seatbelt-client=73
+              72705         0.0 S     4T   0:00.00   0:00.00 
+              72705         0.0 S     4T   0:00.00   0:00.00 
+              72705         0.0 S     4T   0:00.00   0:00.00 
+              72705         0.0 S     4T   0:00.00   0:00.00 
+              72705         0.0 S     4T   0:00.01   0:00.02 
+              72705         0.0 S     4T   0:00.00   0:00.00 
+              72705         0.0 S     4T   0:00.00   0:00.00 
+              72705         0.0 S     4T   0:00.00   0:00.00 
+              72705         0.0 S     4T   0:00.00   0:00.00 
+              72705         0.0 S     4T   0:00.00   0:00.01 
+              72705         0.0 S     4T   0:00.00   0:00.00 
+              72705         0.0 S     4T   0:00.00   0:00.00 
+              72705         0.0 S     4T   0:00.00   0:00.00 
+              72705         0.0 S     4T   0:00.00   0:00.00 
+              72705         0.0 S     4T   0:00.00   0:00.00 
+              72705         0.0 S     4T   0:00.00   0:00.00 
+              72705         0.0 S     4T   0:00.00   0:00.00 
+              72705         0.0 S     4T   0:00.00   0:00.00 
+              72705         0.0 S     4T   0:00.00   0:00.01 
+              72705         0.0 S     4T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 72706   ??    0.0 S     4T   0:00.02   0:00.03 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/157.0.8103.52/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --user-data-dir=/tmp/brtl-chrome --lang=ja --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=8 --launch-time-ticks=1086425594554 --shared-files --metrics-shmem-handle=1752395122,r,4920387966731010478,9510164817868353241,1572864 --field-trial-handle=1718379636,r,6267720530299893181,6574174850945970571,262144 --variations-seed-version=20261109-090103.868000-production --pseudonymization-salt-handle=1935764596,r,7351121409230987745,7322703993202185203,4 --trace-process-track-uuid=3190708993808206286 --seatbelt-client=73
+              72706         0.0 S     4T   0:00.00   0:00.00 
+              72706         0.0 S     4T   0:00.00   0:00.00 
+              72706         0.0 S     4T   0:00.00   0:00.00 
+              72706         0.0 S     4T   0:00.00   0:00.00 
+              72706         0.0 S     4T   0:00.00   0:00.01 
+              72706         0.0 S     4T   0:00.00   0:00.00 
+              72706         0.0 S     4T   0:00.00   0:00.00 
+              72706         0.0 S     4T   0:00.00   0:00.00 
+              72706         0.0 S     4T   0:00.00   0:00.00 
+              72706         0.0 S     4T   0:00.00   0:00.00 
+              72706         0.0 S     4T   0:00.00   0:00.00 
+              72706         0.0 S     4T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 72708   ??   98.6 R    47T   0:00.09   0:01.82 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/157.0.8103.52/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --user-data-dir=/tmp/brtl-chrome --lang=ja --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=7 --launch-time-ticks=1086425596565 --shared-files --metrics-shmem-handle=1752395122,r,15869852189016842004,7208119955746506388,1572864 --field-trial-handle=1718379636,r,6267720530299893181,6574174850945970571,262144 --variations-seed-version=20261109-090103.868000-production --pseudonymization-salt-handle=1935764596,r,7351121409230987745,7322703993202185203,4 --trace-process-track-uuid=3190708992871164437 --seatbelt-client=73
+              72708         0.0 S    47T   0:00.00   0:00.00 
+              72708         0.0 S    37T   0:00.00   0:00.00 
+              72708         0.0 S    37T   0:00.00   0:00.00 
+              72708         0.0 S    37T   0:00.00   0:00.00 
+              72708         0.0 S    37T   0:00.01   0:00.04 
+              72708         0.0 S    47T   0:00.00   0:00.00 
+              72708         0.0 S    47T   0:00.00   0:00.00 
+              72708         0.0 S     4T   0:00.00   0:00.00 
+              72708         0.0 S    47T   0:00.01   0:00.01 
+              72708         0.0 S    37T   0:00.00   0:00.00 
+              72708         1.9 S    47T   0:00.04   0:00.17 
+              72708         0.0 S    37T   0:00.00   0:00.00 
+              72708         0.0 S    37T   0:00.00   0:00.00 
+              72708         0.0 S    37T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 72711   ??    0.0 S     4T   0:00.02   0:00.02 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/157.0.8103.52/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --user-data-dir=/tmp/brtl-chrome --extension-process --lang=ja --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=9 --launch-time-ticks=1086426277744 --shared-files --metrics-shmem-handle=1752395122,r,768081104189274568,13143131743493432024,1572864 --field-trial-handle=1718379636,r,6267720530299893181,6574174850945970571,262144 --variations-seed-version=20261109-090103.868000-production --pseudonymization-salt-handle=1935764596,r,7351121409230987745,7322703993202185203,4 --trace-process-track-uuid=3190708994745248135 --seatbelt-client=26
+              72711         0.0 S     4T   0:00.00   0:00.00 
+              72711         0.0 S     4T   0:00.00   0:00.00 
+              72711         0.0 S     4T   0:00.00   0:00.00 
+              72711         0.0 S     4T   0:00.00   0:00.00 
+              72711         0.0 S     4T   0:00.00   0:00.01 
+              72711         0.0 S     4T   0:00.00   0:00.00 
+              72711         0.0 S     4T   0:00.00   0:00.00 
+              72711         0.0 S     4T   0:00.00   0:00.00 
+              72711         0.0 S     4T   0:00.00   0:00.00 
+              72711         0.0 S     4T   0:00.00   0:00.00 
+              72711         0.0 S     4T   0:00.00   0:00.00 
+              72711         0.0 S     4T   0:00.00   0:00.00 
+              72711         0.0 S     4T   0:00.01   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 72712   ??    0.0 S     4T   0:00.02   0:00.03 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/157.0.8103.52/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --user-data-dir=/tmp/brtl-chrome --extension-process --lang=ja --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=10 --launch-time-ticks=1086426283104 --shared-files --metrics-shmem-handle=1752395122,r,13474634184701229416,13781144467180134689,1572864 --field-trial-handle=1718379636,r,6267720530299893181,6574174850945970571,262144 --variations-seed-version=20261109-090103.868000-production --pseudonymization-salt-handle=1935764596,r,7351121409230987745,7322703993202185203,4 --trace-process-track-uuid=3190708995682289984 --seatbelt-client=59
+              72712         0.0 S     4T   0:00.00   0:00.00 
+              72712         0.0 S     4T   0:00.00   0:00.00 
+              72712         0.0 S     4T   0:00.00   0:00.00 
+              72712         0.0 S     4T   0:00.00   0:00.00 
+              72712         0.0 S     4T   0:00.00   0:00.01 
+              72712         0.0 S     4T   0:00.00   0:00.00 
+              72712         0.0 S     4T   0:00.00   0:00.00 
+              72712         0.0 S     4T   0:00.00   0:00.00 
+              72712         0.0 S     4T   0:00.00   0:00.00 
+              72712         0.0 S     4T   0:00.00   0:00.00 
+              72712         0.0 S     4T   0:00.00   0:00.00 
+              72712         0.0 S     4T   0:00.00   0:00.00 
+              72712         0.0 S     4T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 72713   ??    0.0 S     4T   0:00.02   0:00.02 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/157.0.8103.52/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --user-data-dir=/tmp/brtl-chrome --extension-process --lang=ja --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=11 --launch-time-ticks=1086426287124 --shared-files --metrics-shmem-handle=1752395122,r,7067216901246880295,12787105558118995942,1572864 --field-trial-handle=1718379636,r,6267720530299893181,6574174850945970571,262144 --variations-seed-version=20261109-090103.868000-production --pseudonymization-salt-handle=1935764596,r,7351121409230987745,7322703993202185203,4 --trace-process-track-uuid=3190708996619331833 --seatbelt-client=59
+              72713         0.0 S     4T   0:00.00   0:00.00 
+              72713         0.0 S     4T   0:00.00   0:00.00 
+              72713         0.0 S     4T   0:00.00   0:00.00 
+              72713         0.0 S     4T   0:00.00   0:00.00 
+              72713         0.0 S     4T   0:00.00   0:00.01 
+              72713         0.0 S     4T   0:00.00   0:00.00 
+              72713         0.0 S     4T   0:00.00   0:00.00 
+              72713         0.0 S     4T   0:00.00   0:00.00 
+              72713         0.0 S     4T   0:00.00   0:00.00 
+              72713         0.0 S     4T   0:00.00   0:00.00 
+              72713         0.0 S     4T   0:00.00   0:00.00 
+              72713         0.0 S     4T   0:00.00   0:00.00 
+              72713         0.0 S     4T   0:00.00   0:00.00 
+              72713         0.0 S     4T   0:00.00   0:00.00 
+

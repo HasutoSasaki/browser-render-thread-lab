@@ -1,0 +1,164 @@
+## plugin-container (73085)  threads=24
+      2/2626  com.apple.main-thread
+               2 ???  (libmozglue.dylib)
+
+## plugin-container (73130)  threads=7
+      6/2516  (unnamed)
+               2 objc_tls_direct_base<AutoreleasePoolPage*, (tls_key)3, AutoreleasePoolPage::HotPageDealloc>::dtor_(void*)  (libobjc.A.dylib)
+               1 malloc_usable_size  (libmozglue.dylib)
+               1 malloc_usable_size  (libmozglue.dylib)
+
+## Firefox GPU Helper (73131)  threads=34
+    209/2441  Renderer
+               8 iokit_user_client_trap  (IOKit)
+               6 -[AGXG16GFamilyBlitContext initWithCommandBuffer:descriptor:]  (AGXMetalG16G_B0)
+               4 ???  (XUL)
+           hits: GLDTextureRec::uploadTextureLevel(unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, GLDBufferRec*, unsigned char*, int, int, int, id<MTLCommandBufferSPI> () block_pointer, void (objc_object<MTLCommandBufferSPI>, unsigned int) block_pointer, void (void () block_pointer) block_pointer, void (void () block_pointer), GLDPixelModeRec const*, bool, bool) | glBlitFramebuffer | glBlitFramebufferEXT_Exec | gleBlitFramebuffer | gldBlitFramebufferData | AGX::FramebufferGen3_2<AGX::HAL200::Encoders, AGX::HAL200::Classes, AGX::HAL200::ObjClasses>::addGPUResources(IOGPUResourceList*, AGX::HAL200::ResourceGroupUsage&, AGX::Framebuffer<AGX::HAL200::Encoders, AGX::HAL200::Classes, AGX::HAL200::ObjClasses>::ResourceMask) const | IOSurfaceBindAccel | AGX::FramebufferGen3<AGX::HAL200::Encoders, AGX::HAL200::Classes, AGX::HAL200::ObjClasses>::updateResourceGroupUsage(AGX::HAL200::ResourceGroupUsage*) const
+     94/2507  WRRenderBackend#0
+               5 pthread_mutex_lock  (libsystem_pthread.dylib)
+               3 ???  (XUL)
+               3 __psynch_cvsignal  (libsystem_kernel.dylib)
+     27/2507  Compositor
+               3 ???  (XUL)
+               1 mozilla::detail::ConditionVariableImpl::wait(mozilla::detail::MutexImpl&)  (libmozglue.dylib)
+               1 ???  (XUL)
+     13/2507  IPC I/O Child
+               2 __psynch_cvsignal  (libsystem_kernel.dylib)
+               2 _pthread_exit_if_canceled  (libsystem_pthread.dylib)
+               1 ???  (XUL)
+     10/64    com.Metal.CommandQueueDispatch
+               8 iokit_user_client_trap  (IOKit)
+               4 mach_absolute_time  (libsystem_kernel.dylib)
+               4 IODataQueueDequeue  (IOKit)
+           hits: -[_MTLCommandQueue submitCommandBuffer:] | __40-[_MTLCommandQueue submitCommandBuffer:]_block_invoke | -[_MTLCommandQueue _submitAvailableCommandBuffers] | -[IOGPUMetalCommandQueue submitCommandBuffers:count:] | -[IOGPUMetalCommandQueue _submitCommandBuffers:count:] | -[IOGPUMetalCommandBuffer fillCommandBufferArgs:commandQueue:] | glBlitFramebuffer | glBlitFramebufferEXT_Exec
+      4/1822  (unnamed)
+               2 calloc  (libmozglue.dylib)
+               1 _platform_memmove  (libsystem_platform.dylib)
+               1 _dispatch_workloop_worker_thread  (libdispatch.dylib)
+      2/2501  (unnamed)
+               1 malloc_type_calloc  (libsystem_malloc.dylib)
+               1 _dispatch_source_wakeup  (libdispatch.dylib)
+      1/1     com.Metal.CompletionQueueDispatch
+               1 objc_release  (libobjc.A.dylib)
+      1/1     com.apple.Metal.telemetryQ
+               1 dispatch_source_cancel.cold.2  (libdispatch.dylib)
+               1 _depthStencilKeyHash(void const*)  (AppleMetalOpenGLRenderer)
+           hits: gldClearFramebufferData
+
+## plugin-container (73154)  threads=23
+   1973/1973  com.apple.main-thread
+            1588 mach_absolute_time  (libsystem_kernel.dylib)
+              55 ???  (<unknown binary>)
+              40 ???  (XUL)
+      7/1973  IPC I/O Child
+               3 ???  (XUL)
+               1 mozilla::detail::MutexImpl::lock()  (libmozglue.dylib)
+               1 pthread_setspecific  (libsystem_pthread.dylib)
+
+## plugin-container (73212)  threads=7
+  (all idle)
+
+## plugin-container (73213)  threads=30
+     26/26    app exceptions timeout queue
+              17 malloc_usable_size  (libmozglue.dylib)
+               8 free  (libmozglue.dylib)
+               1 objc_release  (libobjc.A.dylib)
+      1/682   (unnamed)
+               1 objc_tls_direct_base<AutoreleasePoolPage*, (tls_key)3, AutoreleasePoolPage::HotPageDealloc>::dtor_(void*)  (libobjc.A.dylib)
+
+## plugin-container (73215)  threads=23
+    416/2613  com.apple.main-thread
+              91 ???  (XUL)
+              29 ???  (XUL)
+              27 ???  (XUL)
+      1/2613  IPC I/O Child
+               1 cerror  (libsystem_kernel.dylib)
+      1/2613  Timer
+               1 ???  (XUL)
+      1/2613  TaskController #0
+               1 ???  (XUL)
+      1/2613  TaskController #1
+               1 ???  (XUL)
+
+## plugin-container (73228)  threads=24
+    104/2638  com.apple.main-thread
+              11 getrusage  (libsystem_kernel.dylib)
+               8 __psynch_mutexdrop  (libsystem_kernel.dylib)
+               7 ???  (XUL)
+      3/3     app exceptions timeout queue
+               1 find_zone_and_free  (libsystem_malloc.dylib)
+               1 _free  (libsystem_malloc.dylib)
+               1 _dispatch_continuation_pop  (libdispatch.dylib)
+      1/2638  Timer
+               1 ???  (XUL)
+
+## plugin-container (73231)  threads=22
+      1/2156  Timer
+               1 ???  (XUL)
+      1/214   (unnamed)
+               1 _dispatch_cache_cleanup  (libdispatch.dylib)
+
+## plugin-container (73232)  threads=22
+      2/2     app exceptions timeout queue
+               1 malloc_usable_size  (libmozglue.dylib)
+               1 cow_cleanup  (CoreFoundation)
+
+## firefox (89725)  threads=74
+     77/1990  com.apple.main-thread
+               7 ???  (XUL)
+               4 ???  (libmozglue.dylib)
+               3 ???  (XUL)
+           hits: _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSources0 | __CFRunLoopDoSource0 | __CFRunLoopDoObservers
+     36/1990  Compositor
+               2 iokit_user_client_trap  (IOKit)
+               1 CFDictionaryCreateMutable  (CoreFoundation)
+               1 __CFStringHash  (CoreFoundation)
+           hits: CA::Transaction::commit() | CA::Context::commit_transaction(CA::Transaction*, double, double*) | CA::Layer::commit_if_needed(CA::Transaction*, void (CA::Layer*, unsigned int, unsigned int) block_pointer) | invocation function for block in CA::Context::commit_transaction(CA::Transaction*, double, double*) | -[CALayer(CALayerPrivate) _copyRenderLayer:layerFlags:commitFlags:] | CA::Render::copy_render_value(void const*, CGColorSpace*) | CA::Render::Surface::Surface(__IOSurface*, unsigned int, unsigned int, unsigned int, CA::Render::YCbCrMatrix, CA::Render::ChromaLocation) | CA::Render::iosurface_load_attachments(CA::Render::Surface*, unsigned int)
+     21/1990  IPC I/O Parent
+              15 __psynch_mutexdrop  (libsystem_kernel.dylib)
+               1 __psynch_cvsignal  (libsystem_kernel.dylib)
+               1 ???  (XUL)
+     17/1990  VsyncIOThread
+               8 _pthread_cond_wait  (libsystem_pthread.dylib)
+               3 __sendmsg  (libsystem_kernel.dylib)
+               1 ???  (XUL)
+     17/1990  CVDisplayLink
+               2 __psynch_cvsignal  (libsystem_kernel.dylib)
+               2 ???  (XUL)
+               2 moz_xmalloc  (libmozglue.dylib)
+           hits: CVDisplayLink::runIOThread() | CVDisplayLink::waitUntil(unsigned long long) | CVDisplayLink::performIO(CVTimeStamp*) | CVCGDisplayLink::getDisplayTimes(unsigned long long*, unsigned long long*, unsigned long long*) | CVCGDisplayLink::updateDisplayTiming() | SLSDisplayGetCurrentVBLDelta | CVDisplayLink::getCurrentTime(CVTimeStamp*)
+      9/1990  IPDL Background
+               5 __sendmsg  (libsystem_kernel.dylib)
+               1 DYLD-STUB$$pthread_getspecific  (libnss3.dylib)
+               1 ???  (XUL)
+      8/1990  TaskController #0
+               1 ???  (XUL)
+               1 ???  (XUL)
+               1 ???  (XUL)
+      4/1990  IndexedDB IO #35
+               2 ???  (libnss3.dylib)
+               1 ???  (libnss3.dylib)
+               1 ???  (XUL)
+      2/1990  glean.dispatcher
+               1 _platform_memmove  (libsystem_platform.dylib)
+               1 ???  (XUL)
+      2/1990  DOM Worker
+               1 ???  (XUL)
+               1 ???  (XUL)
+      2/1990  DOM Worker
+               1 ???  (XUL)
+               1 ???  (XUL)
+      1/1990  com.apple.NSEventThread
+               1 __CF_IS_OBJC  (CoreFoundation)
+           hits: _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoTimers
+      1/1990  Timer
+               1 ???  (XUL)
+           hits: CFRunLoopWakeUp
+      1/1990  TaskController #2
+               1 ???  (XUL)
+      1/1     CA DispatchGroup
+               1 CABackingStoreCollect_(double, bool)  (QuartzCore)
+
+## crashhelper (89738)  threads=2
+  (all idle)
+

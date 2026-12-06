@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<title>many transform animations</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 24px; }
+  #boxes { position: relative; width: 640px; height: 420px; border: 1px solid #999; overflow: hidden; }
+  .box { position: absolute; left: 0; width: 12px; height: 12px; background: #2563eb; animation: move 1s linear infinite alternate; }
+  @keyframes move { to { transform: translateX(600px); } }
+</style>
+<h1>transform のアニメーションをたくさん動かす</h1>
+<p>箱の数: <span id="n"></span> ／ requestAnimationFrame の回数: <span id="count">0</span> <strong id="state"></strong></p>
+<div id="boxes"></div>
+<script>
+  // ?n=<個数> で箱の数、?delay=<ms>&block=<ms> で読み込み後に Main Thread を止める（index.html と同じ）
+  const q = new URLSearchParams(location.search);
+  const n = Number(q.get('n') ?? 300);
+  const blockMs = Number(q.get('block') ?? 10000);
+  const delayMs = q.get('delay');
+
+  const boxes = document.getElementById('boxes');
+  for (let i = 0; i < n; i++) {
+    const b = document.createElement('div');
+    b.className = 'box';
+    b.style.top = `${(i % 30) * 14}px`;
+    // 箱ごとに動きの位相をずらす
+    b.style.animationDelay = `${-(i * 37 % 1000)}ms`;
+    boxes.appendChild(b);
+  }
+  document.getElementById('n').textContent = n;
+
+  let frames = 0;
+  const count = document.getElementById('count');
+  (function tick() { count.textContent = ++frames; requestAnimationFrame(tick); })();
+
+  function block() {
+    document.getElementById('state').textContent = `${blockMs}ms 止めています...`;
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      const end = performance.now() + blockMs;
+      while (performance.now() < end) {}
+      document.getElementById('state').textContent = '止め終わりました';
+    }));
+  }
+  if (delayMs !== null) setTimeout(block, Number(delayMs));
+</script>

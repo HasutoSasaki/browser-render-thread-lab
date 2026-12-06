@@ -1,0 +1,316 @@
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 73085   ??    0.0 S    31T   0:00.13   0:00.18 /Applications/Firefox.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container -isForBrowser -prefsHandle 0:38587 -prefMapHandle 1:302195 -jsInitHandle 2:161360 -sbStartup -sbAppPath /Applications/Firefox.app -sbLevel 3 -parentBuildID 20261102144711 -ipcHandle 0 -initialChannelId {573a4e2f-6528-4264-bfb7-60a9832214e0} -parentPid 89725 -crashHelperPid 89738 -crashHelperSend 3 -crashHelperRecv 0 -crashReporter gecko-crash-server-pipe.89725 -greomni /Applications/Firefox.app/Contents/Resources/omni.ja -appomni /Applications/Firefox.app/Contents/Resources/browser/omni.ja -appDir /Applications/Firefox.app/Contents/Resources/browser -profile /private/tmp/brtl-ff org.mozilla.machname.951751870 8 tab
+              73085         0.0 S    31T   0:00.00   0:00.00 
+              73085         0.0 S    31T   0:00.00   0:00.00 
+              73085         0.0 S    31T   0:00.01   0:00.00 
+              73085         0.0 S    31T   0:00.00   0:00.00 
+              73085         0.0 S    31T   0:00.00   0:00.00 
+              73085         0.0 S    31T   0:00.00   0:00.00 
+              73085         0.0 S    31T   0:00.00   0:00.00 
+              73085         0.0 S    31T   0:00.00   0:00.00 
+              73085         0.0 S    31T   0:00.00   0:00.00 
+              73085         0.0 S    31T   0:00.00   0:00.00 
+              73085         0.0 S    31T   0:00.00   0:00.00 
+              73085         0.0 S    31T   0:00.00   0:00.00 
+              73085         0.0 S    31T   0:00.00   0:00.00 
+              73085         0.0 S    31T   0:00.00   0:00.00 
+              73085         0.0 S    31T   0:00.00   0:00.00 
+              73085         0.0 S    31T   0:00.00   0:00.00 
+              73085         0.0 S    31T   0:00.00   0:00.00 
+              73085         0.0 S    31T   0:00.00   0:00.00 
+              73085         0.0 S    31T   0:00.00   0:00.01 
+              73085         0.0 S    31T   0:00.00   0:00.00 
+              73085         0.0 S    31T   0:00.00   0:00.00 
+              73085         0.0 S    31T   0:00.00   0:00.00 
+              73085         0.0 S    31T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 73130   ??    0.0 S    31T   0:00.06   0:00.05 /Applications/Firefox.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container -parentBuildID 20261102144711 -prefsHandle 0:38587 -prefMapHandle 1:302195 -sbStartup -sbAppPath /Applications/Firefox.app -ipcHandle 0 -initialChannelId {efe19006-509e-4cde-92d0-b47fc134be4b} -parentPid 89725 -crashHelperPid 89738 -crashHelperSend 2 -crashHelperRecv 0 -crashReporter gecko-crash-server-pipe.89725 -appDir /Applications/Firefox.app/Contents/Resources/browser -profile /private/tmp/brtl-ff org.mozilla.machname.1633541890 9 rdd
+              73130         0.0 S    31T   0:00.00   0:00.00 
+              73130         0.0 S    31T   0:00.00   0:00.00 
+              73130         0.0 S    31T   0:00.00   0:00.00 
+              73130         0.0 S    31T   0:00.00   0:00.00 
+              73130         0.0 S    31T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 73131   ??    0.4 S    31T   0:00.19   0:00.10 /Applications/Firefox.app/Contents/MacOS/gpu-helper.app/Contents/MacOS/Firefox GPU Helper -parentBuildID 20261102144711 -prefsHandle 0:38587 -prefMapHandle 1:302195 -sbStartup -sbAppPath /Applications/Firefox.app -ipcHandle 0 -initialChannelId {473787dd-390a-40f5-8b55-50a4a26936df} -parentPid 89725 -crashHelperPid 89738 -crashHelperSend 2 -crashHelperRecv 0 -crashReporter gecko-crash-server-pipe.89725 -appDir /Applications/Firefox.app/Contents/Resources/browser -profile /private/tmp/brtl-ff org.mozilla.machname.55129577 10 gpu
+              73131         0.0 S    31T   0:00.00   0:00.00 
+              73131         0.0 S    31T   0:00.00   0:00.00 
+              73131         0.7 S    31T   0:00.02   0:00.01 
+              73131         0.0 S    31T   0:00.01   0:00.02 
+              73131         1.6 S    31T   0:00.02   0:00.04 
+              73131         0.5 S    31T   0:00.01   0:00.03 
+              73131         1.0 S    31T   0:00.01   0:00.01 
+              73131         8.7 S    31T   0:00.20   0:00.37 
+              73131         0.0 S    31T   0:00.00   0:00.01 
+              73131         0.0 S    31T   0:00.00   0:00.01 
+              73131         0.0 S    31T   0:00.00   0:00.01 
+              73131         0.0 S    31T   0:00.00   0:00.01 
+              73131         0.0 S    31T   0:00.00   0:00.00 
+              73131         0.0 S    31T   0:00.00   0:00.00 
+              73131         0.0 S    31T   0:00.00   0:00.00 
+              73131         0.0 S    31T   0:00.00   0:00.00 
+              73131         0.0 S    31T   0:00.00   0:00.00 
+              73131         0.0 S    31T   0:00.00   0:00.00 
+              73131         0.0 S    31T   0:00.00   0:00.00 
+              73131         0.0 S    31T   0:00.00   0:00.00 
+              73131         2.0 S    31T   0:00.01   0:00.06 
+              73131         0.1 S    31T   0:00.00   0:00.00 
+              73131         2.8 S    31T   0:00.02   0:00.08 
+              73131         0.0 S    31T   0:00.00   0:00.00 
+              73131         0.0 S    31T   0:00.00   0:00.00 
+              73131         0.0 S    31T   0:00.00   0:00.00 
+              73131         0.0 S    31T   0:00.00   0:00.00 
+              73131         0.0 S    31T   0:00.00   0:00.00 
+              73131         0.0 S    31T   0:00.00   0:00.00 
+              73131         0.0 S    31T   0:00.00   0:00.00 
+              73131         0.0 S     4T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 73154   ??   10.0 S    31T   0:00.08   0:00.34 /Applications/Firefox.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container -isForBrowser -prefsHandle 0:33753 -prefMapHandle 1:302195 -jsInitHandle 2:161360 -sbStartup -sbAppPath /Applications/Firefox.app -sbLevel 3 -parentBuildID 20261102144711 -ipcHandle 0 -initialChannelId {649bdc95-6794-4663-80c0-d4367288ddd5} -parentPid 89725 -crashHelperPid 89738 -crashHelperSend 3 -crashHelperRecv 0 -crashReporter gecko-crash-server-pipe.89725 -greomni /Applications/Firefox.app/Contents/Resources/omni.ja -appomni /Applications/Firefox.app/Contents/Resources/browser/omni.ja -appDir /Applications/Firefox.app/Contents/Resources/browser -profile /private/tmp/brtl-ff org.mozilla.machname.2042024108 11 tab
+              73154         0.0 S    31T   0:00.00   0:00.00 
+              73154         0.0 S    31T   0:00.00   0:00.00 
+              73154         0.9 S    31T   0:00.02   0:00.02 
+              73154         0.0 S    31T   0:00.00   0:00.00 
+              73154         0.0 S    31T   0:00.00   0:00.00 
+              73154         0.0 S    31T   0:00.00   0:00.00 
+              73154         0.0 S    31T   0:00.00   0:00.00 
+              73154         0.0 S    31T   0:00.00   0:00.00 
+              73154         0.0 S    31T   0:00.00   0:00.00 
+              73154         0.0 S    31T   0:00.00   0:00.00 
+              73154         0.0 S    31T   0:00.00   0:00.00 
+              73154         0.0 S    31T   0:00.00   0:00.00 
+              73154         0.0 S    31T   0:00.00   0:00.00 
+              73154         0.0 S    31T   0:00.00   0:00.00 
+              73154         0.0 S    31T   0:00.00   0:00.00 
+              73154         0.0 S    31T   0:00.00   0:00.00 
+              73154         0.0 S    31T   0:00.00   0:00.00 
+              73154         0.0 S    31T   0:00.00   0:00.00 
+              73154         0.0 S    31T   0:00.00   0:00.00 
+              73154         0.0 S    31T   0:00.00   0:00.00 
+              73154         0.0 S    31T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 73212   ??    0.0 S    31T   0:00.02   0:00.04 /Applications/Firefox.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container -parentBuildID 20261102144711 -sandboxingKind 0 -prefsHandle 0:56614 -prefMapHandle 1:302195 -sbStartup -sbAppPath /Applications/Firefox.app -ipcHandle 0 -initialChannelId {11838563-428a-4bed-a44d-e5666ed42dc5} -parentPid 89725 -crashHelperPid 89738 -crashHelperSend 2 -crashHelperRecv 0 -crashReporter gecko-crash-server-pipe.89725 -appDir /Applications/Firefox.app/Contents/Resources/browser -profile /private/tmp/brtl-ff org.mozilla.machname.1416643033 13 utility
+              73212         0.0 S    31T   0:00.00   0:00.00 
+              73212         0.0 S    31T   0:00.00   0:00.00 
+              73212         0.0 S    31T   0:00.00   0:00.00 
+              73212         0.0 S    20T   0:00.00   0:00.00 
+              73212         0.0 S    20T   0:00.06   0:00.04 
+              73212         0.0 S    20T   0:00.00   0:00.00 
+              73212         0.0 S    31T   0:00.00   0:00.00 
+              73212         0.0 S    31T   0:00.00   0:00.00 
+              73212         0.0 S    31T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 73213   ??    0.9 S     4T   0:00.13   0:00.37 /Applications/Firefox.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container -isForBrowser -prefsHandle 0:56614 -prefMapHandle 1:302195 -jsInitHandle 2:161360 -sbStartup -sbAppPath /Applications/Firefox.app -sbLevel 3 -parentBuildID 20261102144711 -ipcHandle 0 -initialChannelId {aa9771ea-b02d-4f0f-be9e-06252589197c} -parentPid 89725 -crashHelperPid 89738 -crashHelperSend 3 -crashHelperRecv 0 -crashReporter gecko-crash-server-pipe.89725 -greomni /Applications/Firefox.app/Contents/Resources/omni.ja -appomni /Applications/Firefox.app/Contents/Resources/browser/omni.ja -appDir /Applications/Firefox.app/Contents/Resources/browser -profile /private/tmp/brtl-ff org.mozilla.machname.1851879453 14 tab
+              73213         0.0 S    31T   0:00.00   0:00.00 
+              73213         0.0 S    31T   0:00.00   0:00.00 
+              73213         0.0 S    31T   0:00.00   0:00.00 
+              73213         0.0 S    31T   0:00.00   0:00.00 
+              73213         0.0 S     4T   0:00.00   0:00.00 
+              73213         0.0 S    31T   0:00.00   0:00.00 
+              73213         0.0 S    31T   0:00.00   0:00.00 
+              73213         0.0 S    31T   0:00.00   0:00.00 
+              73213         0.0 S    31T   0:00.00   0:00.01 
+              73213         0.0 S    31T   0:00.00   0:00.00 
+              73213         0.0 S    31T   0:00.00   0:00.00 
+              73213         0.0 S    31T   0:00.00   0:00.00 
+              73213         0.0 S    31T   0:00.00   0:00.00 
+              73213         0.0 S    31T   0:00.00   0:00.00 
+              73213         0.0 S    31T   0:00.00   0:00.00 
+              73213         0.0 S    31T   0:00.00   0:00.00 
+              73213         0.0 S    31T   0:00.00   0:00.00 
+              73213         0.0 S    31T   0:00.00   0:00.00 
+              73213         0.0 S    31T   0:00.00   0:00.00 
+              73213         0.0 S    31T   0:00.01   0:00.04 
+              73213         0.0 S    31T   0:00.00   0:00.03 
+              73213         0.0 S    31T   0:00.00   0:00.01 
+              73213         0.0 S    31T   0:00.00   0:00.00 
+              73213         0.0 S    31T   0:00.00   0:00.00 
+              73213         0.0 S    31T   0:00.00   0:00.00 
+              73213         0.0 S    31T   0:00.00   0:00.00 
+              73213         0.0 S    31T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 73215   ??    0.0 S     4T   0:00.05   0:00.09 /Applications/Firefox.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container -isForBrowser -prefsHandle 0:51723 -prefMapHandle 1:302195 -jsInitHandle 2:161360 -sbStartup -sbAppPath /Applications/Firefox.app -sbLevel 3 -parentBuildID 20261102144711 -ipcHandle 0 -initialChannelId {56a0397c-6369-4780-b766-b0afdaa0f25c} -parentPid 89725 -crashHelperPid 89738 -crashHelperSend 3 -crashHelperRecv 0 -crashReporter gecko-crash-server-pipe.89725 -greomni /Applications/Firefox.app/Contents/Resources/omni.ja -appomni /Applications/Firefox.app/Contents/Resources/browser/omni.ja -appDir /Applications/Firefox.app/Contents/Resources/browser -profile /private/tmp/brtl-ff org.mozilla.machname.1315506617 15 tab
+              73215         0.0 S    31T   0:00.00   0:00.00 
+              73215         0.0 S    31T   0:00.00   0:00.00 
+              73215         0.0 S    31T   0:00.00   0:00.00 
+              73215         0.0 S    31T   0:00.00   0:00.00 
+              73215         0.0 S     4T   0:00.00   0:00.00 
+              73215         0.0 S    31T   0:00.00   0:00.00 
+              73215         0.0 S    31T   0:00.00   0:00.00 
+              73215         0.0 S    31T   0:00.00   0:00.00 
+              73215         0.0 S    31T   0:00.00   0:00.00 
+              73215         0.0 S    31T   0:00.00   0:00.00 
+              73215         0.0 S    31T   0:00.00   0:00.00 
+              73215         0.0 S    31T   0:00.00   0:00.00 
+              73215         0.0 S    31T   0:00.00   0:00.00 
+              73215         0.0 S    31T   0:00.00   0:00.00 
+              73215         0.0 S    31T   0:00.00   0:00.00 
+              73215         0.0 S    31T   0:00.00   0:00.00 
+              73215         0.0 S    31T   0:00.00   0:00.00 
+              73215         0.0 S    31T   0:00.00   0:00.00 
+              73215         0.0 S    31T   0:00.00   0:00.00 
+              73215         0.0 S    31T   0:00.00   0:00.00 
+              73215         0.0 S    31T   0:00.00   0:00.00 
+              73215         0.0 S    31T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 73228   ??    0.1 S     4T   0:00.04   0:00.07 /Applications/Firefox.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container -isForBrowser -prefsHandle 0:52057 -prefMapHandle 1:302195 -jsInitHandle 2:161360 -sbStartup -sbAppPath /Applications/Firefox.app -sbLevel 3 -parentBuildID 20261102144711 -ipcHandle 0 -initialChannelId {ba407d7c-b95b-4f99-93be-2ef60ff9c055} -parentPid 89725 -crashHelperPid 89738 -crashHelperSend 3 -crashHelperRecv 0 -crashReporter gecko-crash-server-pipe.89725 -greomni /Applications/Firefox.app/Contents/Resources/omni.ja -appomni /Applications/Firefox.app/Contents/Resources/browser/omni.ja -appDir /Applications/Firefox.app/Contents/Resources/browser -profile /private/tmp/brtl-ff org.mozilla.machname.397275020 16 tab
+              73228         0.0 S    31T   0:00.00   0:00.00 
+              73228         0.0 S    31T   0:00.00   0:00.00 
+              73228         0.0 S    31T   0:00.00   0:00.00 
+              73228         0.0 S    31T   0:00.00   0:00.00 
+              73228         0.0 S    31T   0:00.00   0:00.00 
+              73228         0.0 S    31T   0:00.00   0:00.00 
+              73228         0.0 S    31T   0:00.00   0:00.00 
+              73228         0.0 S    31T   0:00.00   0:00.00 
+              73228         0.0 S    31T   0:00.00   0:00.00 
+              73228         0.0 S    31T   0:00.00   0:00.00 
+              73228         0.0 S    31T   0:00.00   0:00.00 
+              73228         0.0 S    31T   0:00.00   0:00.00 
+              73228         0.0 S    31T   0:00.00   0:00.00 
+              73228         0.0 S    31T   0:00.00   0:00.00 
+              73228         0.0 S    31T   0:00.00   0:00.00 
+              73228         0.0 S    31T   0:00.00   0:00.00 
+              73228         0.0 S    31T   0:00.00   0:00.00 
+              73228         0.0 S    31T   0:00.00   0:00.00 
+              73228         0.0 S    31T   0:00.00   0:00.00 
+              73228         0.0 S    31T   0:00.00   0:00.00 
+              73228         0.0 S    31T   0:00.00   0:00.00 
+              73228         0.0 S     4T   0:00.00   0:00.00 
+              73228         0.0 S    31T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 73231   ??    0.0 S    31T   0:00.03   0:00.06 /Applications/Firefox.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container -isForBrowser -prefsHandle 0:52057 -prefMapHandle 1:302195 -jsInitHandle 2:161360 -sbStartup -sbAppPath /Applications/Firefox.app -sbLevel 3 -parentBuildID 20261102144711 -ipcHandle 0 -initialChannelId {01edc0fd-1918-42d8-bacb-70625ab85ea8} -parentPid 89725 -crashHelperPid 89738 -crashHelperSend 3 -crashHelperRecv 0 -crashReporter gecko-crash-server-pipe.89725 -greomni /Applications/Firefox.app/Contents/Resources/omni.ja -appomni /Applications/Firefox.app/Contents/Resources/browser/omni.ja -appDir /Applications/Firefox.app/Contents/Resources/browser -profile /private/tmp/brtl-ff org.mozilla.machname.1753260169 17 tab
+              73231         0.0 S    31T   0:00.00   0:00.00 
+              73231         0.0 S    31T   0:00.00   0:00.00 
+              73231         0.0 S    31T   0:00.00   0:00.00 
+              73231         0.0 S     4T   0:00.00   0:00.00 
+              73231         0.0 S     4T   0:00.00   0:00.00 
+              73231         0.0 S    31T   0:00.00   0:00.00 
+              73231         0.0 S    31T   0:00.00   0:00.00 
+              73231         0.0 S    31T   0:00.00   0:00.00 
+              73231         0.0 S    31T   0:00.00   0:00.00 
+              73231         0.0 S    31T   0:00.00   0:00.00 
+              73231         0.0 S    31T   0:00.00   0:00.00 
+              73231         0.0 S    31T   0:00.00   0:00.00 
+              73231         0.0 S    31T   0:00.00   0:00.00 
+              73231         0.0 S    31T   0:00.00   0:00.00 
+              73231         0.0 S    31T   0:00.00   0:00.00 
+              73231         0.0 S    31T   0:00.00   0:00.00 
+              73231         0.0 S    31T   0:00.00   0:00.00 
+              73231         0.0 S    31T   0:00.00   0:00.00 
+              73231         0.0 S    31T   0:00.00   0:00.00 
+              73231         0.0 S    31T   0:00.00   0:00.00 
+              73231         0.0 S    31T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 73232   ??    0.0 S    31T   0:00.03   0:00.06 /Applications/Firefox.app/Contents/MacOS/plugin-container.app/Contents/MacOS/plugin-container -isForBrowser -prefsHandle 0:52057 -prefMapHandle 1:302195 -jsInitHandle 2:161360 -sbStartup -sbAppPath /Applications/Firefox.app -sbLevel 3 -parentBuildID 20261102144711 -ipcHandle 0 -initialChannelId {b9325dc3-db56-493a-8852-cce61c7ae048} -parentPid 89725 -crashHelperPid 89738 -crashHelperSend 3 -crashHelperRecv 0 -crashReporter gecko-crash-server-pipe.89725 -greomni /Applications/Firefox.app/Contents/Resources/omni.ja -appomni /Applications/Firefox.app/Contents/Resources/browser/omni.ja -appDir /Applications/Firefox.app/Contents/Resources/browser -profile /private/tmp/brtl-ff org.mozilla.machname.1593334954 18 tab
+              73232         0.0 S    31T   0:00.00   0:00.00 
+              73232         0.0 S    31T   0:00.00   0:00.00 
+              73232         0.0 S    31T   0:00.00   0:00.00 
+              73232         0.0 S    31T   0:00.00   0:00.00 
+              73232         0.0 S    31T   0:00.00   0:00.00 
+              73232         0.0 S    31T   0:00.00   0:00.00 
+              73232         0.0 S    31T   0:00.00   0:00.00 
+              73232         0.0 S    31T   0:00.00   0:00.00 
+              73232         0.0 S    31T   0:00.00   0:00.00 
+              73232         0.0 S    31T   0:00.00   0:00.00 
+              73232         0.0 S    31T   0:00.00   0:00.00 
+              73232         0.0 S    31T   0:00.00   0:00.00 
+              73232         0.0 S    31T   0:00.00   0:00.00 
+              73232         0.0 S    31T   0:00.00   0:00.00 
+              73232         0.0 S    31T   0:00.00   0:00.00 
+              73232         0.0 S    31T   0:00.00   0:00.00 
+              73232         0.0 S    31T   0:00.00   0:00.00 
+              73232         0.0 S    31T   0:00.00   0:00.00 
+              73232         0.0 S    31T   0:00.00   0:00.00 
+              73232         0.0 S    31T   0:00.00   0:00.00 
+              73232         0.0 S    31T   0:00.00   0:00.00 
+              73232         0.0 S    31T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 89725   ??    9.9 S    47T   1:05.05   0:33.60 /Applications/Firefox.app/Contents/MacOS/firefox
+              89725         0.0 S    31T   0:00.00   0:00.00 
+              89725         0.0 S    31T   0:00.00   0:00.00 
+              89725         0.1 S    47T   0:04.83   0:00.98 
+              89725         0.4 S    31T   0:00.36   0:00.26 
+              89725         1.1 S    31T   0:00.09   0:00.03 
+              89725         0.1 S    37T   0:02.95   0:00.89 
+              89725         3.0 S    97R   0:03.00   0:01.36 
+              89725         0.3 S    37T   0:00.15   0:00.09 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    31T   0:00.00   0:00.01 
+              89725         0.0 S    31T   0:00.00   0:00.01 
+              89725         0.0 S    31T   0:00.00   0:00.01 
+              89725         0.0 S    31T   0:00.35   0:00.02 
+              89725         0.3 S    31T   0:00.09   0:00.02 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    31T   0:00.43   0:00.33 
+              89725         0.0 S    31T   0:00.10   0:00.09 
+              89725         0.0 S    31T   0:00.04   0:00.03 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:01.39   0:00.09 
+              89725         0.3 S    37T   0:00.01   0:00.01 
+              89725         0.3 S    37T   0:00.01   0:00.00 
+              89725         3.5 S    37T   0:00.07   0:00.06 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.01   0:00.00 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    31T   0:00.00   0:00.00 
+              89725         0.0 S    97R   0:00.00   0:00.00 
+              89725         0.0 S    31T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.17   0:00.03 
+              89725         0.0 S    37T   0:00.02   0:00.00 
+              89725         0.0 S    37T   0:00.05   0:00.02 
+              89725         0.0 S    37T   0:00.03   0:00.01 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.01   0:00.01 
+              89725         0.0 S    37T   0:00.01   0:00.01 
+              89725         0.0 S    37T   0:00.01   0:00.01 
+              89725         0.3 S    54R   0:00.01   0:00.01 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.1 S    37T   0:00.01   0:00.01 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    31T   0:00.02   0:00.00 
+              89725         0.0 S    37T   0:00.02   0:00.27 
+              89725         0.0 S    31T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    47T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.01   0:00.00 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.01   0:00.01 
+              89725         0.0 S    37T   0:00.02   0:00.06 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.8 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    31T   0:00.00   0:00.00 
+              89725         0.0 S    31T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.04   0:00.34 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.00   0:00.02 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+              89725         0.1 S    37T   0:00.00   0:00.00 
+              89725         0.0 S    37T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 89738   ??    0.0 S    31T   0:00.00   0:00.00 /Applications/Firefox.app/Contents/MacOS/crashhelper 89725 gecko-crash-server-pipe.89725 /private/var/folders/bw/_899v0ts4m908z1l3mlhkq900000gn/T/TemporaryItems/ org.mozilla.crashhelper.8944140460787249317 20261102144711
+              89738         0.0 S    31T   0:00.00   0:00.00 
+

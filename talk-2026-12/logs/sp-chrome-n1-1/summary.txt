@@ -1,0 +1,141 @@
+## Google Chrome (96457)  threads=47
+      8/8756  com.apple.main-thread
+               1 ChromeMain  (Google Chrome Framework)
+               1 ChromeMain  (Google Chrome Framework)
+               1 ChromeMain  (Google Chrome Framework)
+           hits: _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSources0 | __CFRunLoopDoSource0 | __CFRunLoopDoTimers | __CFRunLoopDoTimer | __CFRunLoopDoSource1
+      4/8756  ThreadPoolForegroundWorker
+               1 __posix_spawn  (libsystem_kernel.dylib)
+               1 ChromeMain  (Google Chrome Framework)
+               1 CFStringCompareWithOptionsAndLocale  (CoreFoundation)
+      4/8756  ThreadPoolBackgroundWorker
+               1 __posix_spawn  (libsystem_kernel.dylib)
+               1 dataSegmentsContain(objc_class*)  (libobjc.A.dylib)
+               1 __open  (libsystem_kernel.dylib)
+      2/8756  Chrome_IOThread
+               1 ChromeMain  (Google Chrome Framework)
+               1 mach_absolute_time  (libsystem_kernel.dylib)
+      2/1989  (unnamed)
+               1 getMethodNoSuper_nolock(objc_class*, objc_selector*)  (libobjc.A.dylib)
+               1 objc_release  (libobjc.A.dylib)
+           hits: __CFRunLoopDeallocate | __CFRunLoopTimerDeallocate | CFRunLoopTimerInvalidate | __CFFinalizeRunLoop | -[NSRunLoop(NSRunLoop) dealloc] | -[NSRunLoop _deallocHelper]
+      1/8756  HangWatcher
+               1 ChromeMain  (Google Chrome Framework)
+      1/8756  ThreadPoolBackgroundWorker
+               1 ChromeMain  (Google Chrome Framework)
+
+## Google Chrome Helper (Aperitif) (96462)  threads=21
+    124/8663  CVDisplayLink
+              26 mach_absolute_time  (libsystem_kernel.dylib)
+              14 CVDisplayLink::runIOThread()  (CoreVideo)
+              10 mach_absolute_time  (libsystem_kernel.dylib)
+           hits: CVDisplayLink::runIOThread() | CVDisplayLink::waitUntil(unsigned long long) | CVDisplayLink::performIO(CVTimeStamp*) | CFRunLoopWakeUp | CFRunLoopSourceSignal | CVDisplayLink::getCurrentTime(CVTimeStamp*) | CVDisplayLink::calculateNextWakeUpTime(CVTimeStamp*, CVTimeStamp*, bool) | CVCGDisplayLink::getDisplayTimes(unsigned long long*, unsigned long long*, unsigned long long*)
+     90/8663  VizCompositorThread
+               4 ChromeMain  (Google Chrome Framework)
+               3 ChromeMain  (Google Chrome Framework)
+               2 ChromeMain  (Google Chrome Framework)
+           hits: -[NSRunLoop(NSRunLoop) runMode:beforeDate:] | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSources0 | __CFRunLoopDoSource0 | CFRunLoopWakeUp | __CFRunLoopCollectSources0
+     53/8663  com.apple.main-thread
+               2 mach_absolute_time  (libsystem_kernel.dylib)
+               2 ChromeMain  (Google Chrome Framework)
+               1 voucher_mach_msg_revert  (libsystem_kernel.dylib)
+           hits: -[NSRunLoop(NSRunLoop) runMode:beforeDate:] | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSources0 | __CFRunLoopDoSource0 | CA::Transaction::commit() | CA::Context::commit_transaction(CA::Transaction*, double, double*)
+     38/8663  CVDisplayLink
+               8 pthread_mutex_lock  (libsystem_pthread.dylib)
+               7 _pthread_mutex_lock_init_slow  (libsystem_pthread.dylib)
+               5 ChromeMain  (Google Chrome Framework)
+           hits: CVDisplayLink::runIOThread() | CVDisplayLink::waitUntil(unsigned long long) | CVDisplayLink::performIO(CVTimeStamp*) | CFRunLoopWakeUp | CFRunLoopSourceSignal | CVDisplayLink::getCurrentTime(CVTimeStamp*) | CVCGDisplayLink::getDisplayTimes(unsigned long long*, unsigned long long*, unsigned long long*) | CVCGDisplayLink::updateDisplayTiming()
+     11/8663  Chrome_ChildIOThread
+               8 mach_absolute_time  (libsystem_kernel.dylib)
+               1 ChromeMain  (Google Chrome Framework)
+               1 ChromeMain  (Google Chrome Framework)
+           hits: CFRunLoopWakeUp
+
+## Google Chrome Helper (Aperitif) (96463)  threads=15
+      1/8885  ThreadPoolForegroundWorker
+               1 __open  (libsystem_kernel.dylib)
+
+## Google Chrome Helper (Aperitif) (96464)  threads=12
+  (all idle)
+
+## Google Chrome Helper (Aperitif Alerts) (96465)  threads=13
+      1/2101  (unnamed)
+               1 ChromeMain  (Google Chrome Framework)
+
+## Google Chrome Helper (Aperitif Renderer) (96466)  threads=20
+  (all idle)
+
+## Google Chrome Helper (Aperitif Renderer) (96467)  threads=14
+  (all idle)
+
+## Google Chrome Helper (Aperitif Renderer) (96468)  threads=15
+   8361/8361  com.apple.main-thread
+            1884 ChromeMain  (Google Chrome Framework)
+            1701 ChromeMain  (Google Chrome Framework)
+            1583 mach_absolute_time  (libsystem_kernel.dylib)
+     59/8361  Compositor
+               3 ChromeMain  (Google Chrome Framework)
+               2 ChromeMain  (Google Chrome Framework)
+               2 ChromeMain  (Google Chrome Framework)
+
+## WindowServer (WindowServer)  threads=19
+   2615/8508  ws_main_thread
+             186 iokit_user_client_trap  (IOKit)
+              35 CA::Render::Updater::prepare_layer0(CA::Render::Updater::GlobalState&, CA::Render::LayerNode*, CA::Render::Layer const*, CA::Render::Updater::LocalState0&, unsigned long long)  (QuartzCore)
+              34 CA::Render::BackdropState::collect(unsigned int)  (QuartzCore)
+           hits: CGXUpdateDisplay | WS::Updater::UpdateDisplays(CGXConnection*, bool, std::vector<std::shared_ptr<WS::Displays::Display>>) | CA::Render::Update::add_context(CA::Render::Context*, CA::Render::Layer*, CA::Transform const*) | CA::Render::Updater::prepare_layer0(CA::Render::Updater::GlobalState&, CA::Render::LayerNode*, CA::Render::Layer const*, CA::Render::Updater::LocalState0&, unsigned long long) | CA::Render::Updater::prepare_sublayer0(CA::Render::Updater::GlobalState&, CA::Render::Updater::LocalState0&, CA::Render::Layer const*) | CA::Render::Texture::is_protected() const | CA::Render::Layer::compute_frame_offset(CA::Render::Layer const*, double*) const | CA::Render::Updater::layer_node(CA::Render::Layer const*, CA::Render::Updater::GlobalState const&, CA::Render::Updater::LocalState0 const&, bool&)
+     78/8508  com.apple.coreanimation.render-server
+               6 CA::Render::Fence::DeferLockRelease(unsigned long, unsigned int const*)::$_0::__invoke(double, void*)  (QuartzCore)
+               4 <deduplicated_symbol>  (QuartzCore)
+               3 CA::Render::Context::lookup_handle(unsigned long, unsigned int, bool, unsigned int*)  (QuartzCore)
+           hits: CA::Render::Server::server_thread(void*) | CA::Render::Context::apply_streams(CA::Render::Context::CommandStream**, unsigned long) | CA::Render::Context::did_commit(bool, CA::Render::UpdateOrSamplingDeadline, bool, bool) | CA::Render::post_notification(CA::Render::NotificationName, CA::Render::Object*, void*, bool) | WS::CA::callback::context_did_change(void*, void*, void*) | WS::CA::perform_on_main_thread_for_notification_info(WS::CA::ca_context_notification_info*, void (CGXConnection*) block_pointer) | CA::Render::Handle::set_update_flags(unsigned long long) | CA::Render::Context::lookup_handle(unsigned long, unsigned int, bool, unsigned int*)
+     49/8508  (unnamed)
+              15 __WSDataTimelinePushWindowStateForCurrentTime_block_invoke  (SkyLight)
+               5 <deduplicated_symbol>  (libsystem_malloc.dylib)
+               3 semaphore_signal_trap  (libsystem_kernel.dylib)
+     47/8508  com.apple.windowserver.root_queue
+              11 iokit_user_client_trap  (IOKit)
+               4 CFRelease  (CoreFoundation)
+               3 semaphore_signal_trap  (libsystem_kernel.dylib)
+           hits: -[_MTLCommandQueue commandBufferDidComplete:startTime:completionTime:error:] | -[IOGPUMetalCommandBuffer didCompleteWithStartTime:endTime:error:] | IOGPUMetalCommandBufferStorageDealloc | IOGPUMetalCommandBufferStorageReset | -[MTLResourceList releaseAllObjectsAndReset] | MTLResourceListChunkFreeEntries(MTLResourceListChunk*) | _iogpuMetalCommandBufferStorageReleaseCurrentResources(IOGPUMetalCommandBufferStorage*) | IOGPUMetalDeviceShmemUpdateTrimLevel
+     41/8508  com.apple.windowserver.root_queue
+               4 iokit_user_client_trap  (IOKit)
+               4 _xzm_xzone_malloc_tiny  (libsystem_malloc.dylib)
+               3 std::__hash_table<std::__hash_value_type<unsigned int, Legacy::WSUpdatePreviousMCTRecord>>::__emplace_unique_key_args<unsigned int, std::piecewise_construct_t const&, std::tuple<unsigned int const&>, std::tuple<>>(unsigned int const&, std::piecewise_construct_t const&, std::tuple<unsigned int const&>&&, std::tuple<>&&)  (SkyLight)
+           hits: -[_MTLCommandQueue commandBufferDidComplete:startTime:completionTime:error:] | -[IOGPUMetalCommandBuffer didCompleteWithStartTime:endTime:error:] | -[_MTLCommandBuffer didCompleteWithStartTime:endTime:error:] | MTLDispatchListApply | invocation function for block in MetalContext::PrepareNewCommandBuffer(std::vector<void (id<MTLCommandBuffer>) block_pointer>) | -[_MTLSharedEvent dealloc] | -[IOSurfaceSharedEvent dealloc] | IOGPUMetalCommandBufferStorageDealloc
+     40/8508  com.apple.coreanimation.frameinfo.primary
+               2 _xzm_xzone_malloc  (libsystem_malloc.dylib)
+               2 semaphore_signal_trap  (libsystem_kernel.dylib)
+               2 CA::WindowServer::IOMFBDisplay::collect_frame_info(unsigned int)  (QuartzCore)
+           hits: CA::WindowServer::IOMFBServer::frame_info_thread_body(void*) | CFRunLoopRun | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSource1 | FrameInfoNotifyFuncIOShq | PackAndDispatchFrameInfoNotifictionData
+     37/8508  (unnamed)
+              10 __WSDataTimelinePushWindowStateForCurrentTime_block_invoke  (SkyLight)
+               4 _xzm_xzone_malloc_tiny  (libsystem_malloc.dylib)
+               4 std::__tree<std::__value_type<int, std::shared_ptr<ProcessStats>>, std::__map_value_compare<int, std::pair<int const, std::shared_ptr<ProcessStats>>, true>>::__emplace_hint_unique_key_args<int, std::pair<int const, std::shared_ptr<ProcessStats>> const&>(std::__tree_const_iterator<std::__value_type<int, std::shared_ptr<ProcessStats>>, std::__tree_node<std::__value_type<int, std::shared_ptr<ProcessStats>>, void*>*, long>, int const&, std::pair<int const, std::shared_ptr<ProcessStats>> const&)  (SkyLight)
+           hits: -[HIDEventService(HIDFrameworkPrivate) dispatchEvent:]
+     27/8508  com.apple.windowserver.root_queue
+               7 iokit_user_client_trap  (IOKit)
+               2 _xzm_xzone_malloc_tiny  (libsystem_malloc.dylib)
+               2 _xzm_free  (libsystem_malloc.dylib)
+           hits: -[_MTLCommandQueue commandBufferDidComplete:startTime:completionTime:error:] | -[IOGPUMetalCommandBuffer didCompleteWithStartTime:endTime:error:] | -[_MTLCommandBuffer didCompleteWithStartTime:endTime:error:] | invocation function for block in CA::OGL::MetalContext::prepare_new_command_buffer() | IOGPUMetalCommandBufferStorageDealloc | IOGPUMetalCommandBufferStorageReset | -[MTLResourceList releaseAllObjectsAndReset] | _iogpuMetalCommandBufferStorageReleaseCurrentResources(IOGPUMetalCommandBufferStorage*)
+     15/8508  com.apple.coreanimation.display.primary
+               8 mach_msg  (libsystem_kernel.dylib)
+               2 mk_timer_arm_leeway  (libsystem_kernel.dylib)
+               1 voucher_mach_msg_revert  (libsystem_kernel.dylib)
+           hits: CA::WindowServer::IOMFBServer::thread_body(void*) | CFRunLoopRun | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSource1 | CA::WindowServer::IOMFBServer::vsync_callback(__IOMobileFramebuffer*, unsigned long long, unsigned long long, unsigned long long, void*)
+     13/8508  com.apple.coreanimation.cursor.primary
+               2 AutoreleasePoolPage::releaseUntil(objc_object**)  (libobjc.A.dylib)
+               2 __CFRunLoopRun  (CoreFoundation)
+               1 DYLD-STUB$$voucher_mach_msg_revert  (CoreFoundation)
+           hits: CA::WindowServer::IOMFBServer::cursor_thread_body(void*) | CFRunLoopRun | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSource1 | -[_MTLDevice supportsFamily:] | -[_MTLDevice supportsFamily:withFamilyArray:count:]
+      2/8508  com.apple.coreanimation.cursor.external-0
+               1 _pthread_mutex_firstfit_unlock_slow  (libsystem_pthread.dylib)
+               1 CA::WindowServer::IOMFBDisplay::set_cursor_surface(bool, unsigned int*, bool&)  (QuartzCore)
+           hits: CA::WindowServer::IOMFBServer::cursor_thread_body(void*) | CFRunLoopRun | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSource1 | CA::WindowServer::IOMFBServer::cursor_callback(_CADisplayTimer*, unsigned long long, unsigned long long, unsigned long long, void*) | CA::WindowServer::IOMFBDisplay::set_cursor_surface(bool, unsigned int*, bool&)
+      1/8508  com.apple.coreanimation.display.external-0
+               1 mach_absolute_time  (libsystem_kernel.dylib)
+           hits: CA::WindowServer::IOMFBServer::thread_body(void*) | CFRunLoopRun | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort
+      1/8508  com.apple.coreanimation.frameinfo.external-0
+               1 _xzm_free  (libsystem_malloc.dylib)
+           hits: CA::WindowServer::IOMFBServer::frame_info_thread_body(void*) | CFRunLoopRun | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSource1 | FrameInfoNotifyFuncIOShq | PackAndDispatchFrameInfoNotifictionData
+

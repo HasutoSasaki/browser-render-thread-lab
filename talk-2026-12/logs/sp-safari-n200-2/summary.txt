@@ -1,0 +1,181 @@
+## com.apple.WebKit.GPU (1007)  threads=9
+  (all idle)
+
+## com.apple.WebKit.GPU (1008)  threads=8
+      1/8109  com.apple.main-thread
+               1 WebKit::LocalAudioSessionRoutingArbitrator::processDidTerminate()  (WebKit)
+           hits: -[NSRunLoop(NSRunLoop) run] | -[NSRunLoop(NSRunLoop) runMode:beforeDate:] | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSources0 | __CFRunLoopDoSource0 | WTF::RunLoop::performWork(void*)
+      1/5740  JavaScriptCore libpas scavenger
+               1 madvise  (libsystem_kernel.dylib)
+      1/1     com.apple.IPC.ReceiveQueue
+               1 __CFCheckCFInfoPACSignature  (CoreFoundation)
+           hits: CFRunLoopWakeUp
+
+## com.apple.WebKit.Networking (1009)  threads=7
+      3/2425  com.apple.main-thread
+               1 WebKit::WebSharedWorkerServer::~WebSharedWorkerServer()  (WebKit)
+               1 WebKit::PrefetchCache::~PrefetchCache()  (WebKit)
+               1 CFHash  (CoreFoundation)
+           hits: -[NSRunLoop(NSRunLoop) run] | -[NSRunLoop(NSRunLoop) runMode:beforeDate:] | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSources0 | __CFRunLoopDoSource0 | WTF::RunLoop::performWork(void*)
+      1/1     com.apple.IPC.ReceiveQueue
+               1 pas_utility_heap_config_specialized_local_allocator_try_allocate_small_segregated_slow  (JavaScriptCore)
+
+## com.apple.WebKit.WebContent (1010)  threads=5
+      5/2357  com.apple.main-thread
+               1 objc_release  (libobjc.A.dylib)
+               1 WTF::Detail::CallableWrapper<WebCore::Timer::Timer<WebCore::AutoscrollController, WebCore::AutoscrollController>(WebCore::AutoscrollController&, void (WebCore::AutoscrollController::*)())::'lambda'(), void>::~CallableWrapper()  (WebCore)
+               1 Inspector::ConsoleBackendDispatcher::~ConsoleBackendDispatcher()  (JavaScriptCore)
+           hits: -[NSRunLoop(NSRunLoop) run] | -[NSRunLoop(NSRunLoop) runMode:beforeDate:] | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSources0 | __CFRunLoopDoSource0 | WTF::RunLoop::performWork(void*)
+
+## com.apple.Safari.SandboxBroker (1013)  threads=4
+  (all idle)
+
+## com.apple.WebKit.Networking (1021)  threads=4
+      1/2592  com.apple.main-thread
+               1 WTF::RunLoop::currentSingleton()  (JavaScriptCore)
+           hits: -[NSRunLoop(NSRunLoop) run] | -[NSRunLoop(NSRunLoop) runMode:beforeDate:] | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSources0 | __CFRunLoopDoSource0 | WTF::RunLoop::performWork(void*)
+
+## com.apple.WebKit.WebContent (1022)  threads=7
+      3/2669  com.apple.main-thread
+               1 WebCore::ActiveDOMObject::stop()  (WebCore)
+               1 objc_msgSend  (libobjc.A.dylib)
+               1 _platform_strlen  (libsystem_platform.dylib)
+           hits: -[NSRunLoop(NSRunLoop) run] | -[NSRunLoop(NSRunLoop) runMode:beforeDate:] | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSources0 | __CFRunLoopDoSource0 | WTF::RunLoop::performWork(void*)
+      1/2668  JavaScriptCore libpas scavenger
+               1 pas_thread_local_cache_for_all  (JavaScriptCore)
+      1/2667  (unnamed)
+               1 si_item_release  (libsystem_info.dylib)
+      1/1     com.apple.libdispatch-manager
+               1 _dispatch_timer_unote_disarm  (libdispatch.dylib)
+
+## com.apple.WebKit.WebContent (1027)  threads=3
+  (all idle)
+
+## com.apple.Safari.BrowserDataImportingService (1030)  threads=3
+  (all idle)
+
+## com.apple.WebKit.GPU (1068)  threads=4
+  (all idle)
+
+## com.apple.WebKit.Networking (1069)  threads=3
+  (all idle)
+
+## com.apple.WebKit.WebContent (1071)  threads=4
+  (all idle)
+
+## SafariWidgetExtension (3296)  threads=4
+  (all idle)
+
+## com.apple.WebKit.GPU (42968)  threads=6
+  (all idle)
+
+## com.apple.WebKit.Networking (42970)  threads=3
+  (all idle)
+
+## com.apple.WebKit.WebContent (42971)  threads=7
+  (all idle)
+
+## com.apple.WebKit.GPU (639)  threads=7
+      2/5597  JavaScriptCore libpas scavenger
+               2 pas_thread_local_cache_for_all  (JavaScriptCore)
+
+## com.apple.WebKit.GPU (67939)  threads=6
+  (all idle)
+
+## com.apple.WebKit.Networking (67940)  threads=3
+  (all idle)
+
+## com.apple.WebKit.WebContent (67941)  threads=6
+  (all idle)
+
+## Safari (989)  threads=14
+     47/8010  CVDisplayLink
+              12 WebKit::DisplayLink::notifyObserversDisplayDidRefresh()  (WebKit)
+               9 mach_absolute_time  (libsystem_kernel.dylib)
+               8 CVDisplayLink::calculateNextWakeUpTime(CVTimeStamp*, CVTimeStamp*, bool)  (CoreVideo)
+           hits: CVDisplayLink::runIOThread() | CVDisplayLink::waitUntil(unsigned long long) | CVDisplayLink::performIO(CVTimeStamp*) | WebKit::DisplayLink::displayLinkCallback(__CVDisplayLink*, CVTimeStamp const*, CVTimeStamp const*, unsigned long long, unsigned long long*, void*) | WebKit::DisplayLink::notifyObserversDisplayDidRefresh() | WebKit::RemoteLayerTreeDisplayLinkClient::displayLinkFired(unsigned int, WebCore::DisplayUpdate, bool, bool) | CFRunLoopWakeUp | WTF::RunLoop::dispatch(WTF::Function<void ()>&&)
+     20/8010  com.apple.main-thread
+               1 <deduplicated_symbol>  (WebKit)
+               1 WTF::MonotonicTime::now()  (JavaScriptCore)
+               1 WebKit::RemoteScrollingCoordinatorProxyMac::displayDidRefresh(unsigned int)  (WebKit)
+           hits: _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSources0 | __CFRunLoopDoSource0 | WTF::RunLoop::performWork(void*) | WTF::Detail::CallableWrapper<WebKit::RemoteLayerTreeDisplayLinkClient::displayLinkFired(unsigned int, WebCore::DisplayUpdate, bool, bool)::$_0, void>::call() | WebKit::RemoteLayerTreeDrawingAreaProxyMac::didRefreshDisplay()
+      6/8010  JavaScriptCore libpas scavenger
+               2 flush_deallocation_log_for_scavenger  (JavaScriptCore)
+               2 pas_utility_heap_for_all_allocators  (JavaScriptCore)
+               1 pthread_mutex_lock  (libsystem_pthread.dylib)
+      1/2159  (unnamed)
+               1 _dispatch_cache_cleanup  (libdispatch.dylib)
+      1/1     ls-notificationxpcq
+               1 objc_msgSend  (libobjc.A.dylib)
+
+## com.apple.WebKit.WebContent (994)  threads=12
+   7761/7761  com.apple.main-thread
+            6644 mach_absolute_time  (libsystem_kernel.dylib)
+             199 WebCore::jsPerformancePrototypeFunction_now(JSC::JSGlobalObject*, JSC::CallFrame*)  (WebCore)
+             173 WebCore::jsDOMWindow_performance(JSC::JSGlobalObject*, long long, JSC::PropertyName)  (WebCore)
+           hits: -[NSRunLoop(NSRunLoop) run] | -[NSRunLoop(NSRunLoop) runMode:beforeDate:] | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopDoTimers | __CFRunLoopDoTimer | WebCore::timerFired(__CFRunLoopTimer*, void*) | WTF::Detail::CallableWrapper<WebCore::Timer::Timer<WebKit::RemoteLayerTreeDrawingArea, WebKit::RemoteLayerTreeDrawingArea>(WebKit::RemoteLayerTreeDrawingArea&, void (WebKit::RemoteLayerTreeDrawingArea::*)())::'lambda'(), void>::call()
+      2/7761  JavaScriptCore libpas scavenger
+               1 pas_utility_heap_for_all_allocators  (JavaScriptCore)
+               1 _platform_memset  (libsystem_platform.dylib)
+
+## com.apple.WebKit.Networking (999)  threads=6
+  (all idle)
+
+## WindowServer (WindowServer)  threads=23
+   1349/7813  ws_main_thread
+             170 iokit_user_client_trap  (IOKit)
+              40 CA::Render::Updater::prepare_layer0(CA::Render::Updater::GlobalState&, CA::Render::LayerNode*, CA::Render::Layer const*, CA::Render::Updater::LocalState0&, unsigned long long)  (QuartzCore)
+              21 CA::WindowServer::Display::add_shared_surface(CA::WindowServer::Surface*)  (QuartzCore)
+           hits: CGXUpdateDisplay | WS::Updater::UpdateDisplays(CGXConnection*, bool, std::vector<std::shared_ptr<WS::Displays::Display>>) | WS::Displays::SLCADisplay::render_update(WS::Displays::Update&, Compositor*, unsigned int, WSCompositeSourceLayer*) | CompositorMetal::CompositeLayersToDestination(WSCompositeSourceLayer*, WSCompositeDestination*, unsigned long long) | CompositorMetal::composite(WSCompositeSourceLayer*, WSCompositeDestination*, bool, bool) | MetalCompositeLayers | MetalCompositeLayer | __MetalCompositeLayer_block_invoke
+     28/7813  com.apple.coreanimation.render-server
+               5 __bsdthread_ctl  (libsystem_kernel.dylib)
+               4 _kernelrpc_mach_port_deallocate_trap  (libsystem_kernel.dylib)
+               3 x_hash_table_lookup  (QuartzCore)
+           hits: CA::Render::Server::server_thread(void*) | CA::Render::Context::apply_streams(CA::Render::Context::CommandStream**, unsigned long) | CA::Render::Server::CmdStreamMsg::run(bool&, bool&, double&) | CA::Render::Decoder::decode_object(CA::Render::Type) | CA::Render::Layer::Layer(CA::Render::Decoder*) | CA::Render::Decoder::decode_object(unsigned long, CA::Render::Type const*) | CA::Render::Surface::decode(CA::Render::Decoder*) | CA::Render::Texture::decode(CA::Render::Decoder*)
+     17/5397  (unnamed)
+               8 xzm_malloc_zone_malloc_type_calloc  (libsystem_malloc.dylib)
+               2 __WSDataTimelinePushWindowStateForCurrentTime_block_invoke  (SkyLight)
+               1 <deduplicated_symbol>  (SkyLight)
+     16/7813  (unnamed)
+               3 std::__tree<std::__value_type<int, std::shared_ptr<ProcessStats>>, std::__map_value_compare<int, std::pair<int const, std::shared_ptr<ProcessStats>>, true>>::__emplace_hint_unique_key_args<int, std::pair<int const, std::shared_ptr<ProcessStats>> const&>(std::__tree_const_iterator<std::__value_type<int, std::shared_ptr<ProcessStats>>, std::__tree_node<std::__value_type<int, std::shared_ptr<ProcessStats>>, void*>*, long>, int const&, std::pair<int const, std::shared_ptr<ProcessStats>> const&)  (SkyLight)
+               3 __WSDataTimelinePushWindowStateForCurrentTime_block_invoke  (SkyLight)
+               2 semaphore_signal_trap  (libsystem_kernel.dylib)
+      8/7813  com.apple.windowserver.root_queue
+               2 iokit_user_client_trap  (IOKit)
+               1 objc_release  (libobjc.A.dylib)
+               1 _platform_memset  (libsystem_platform.dylib)
+           hits: -[_MTLCommandQueue commandBufferDidComplete:startTime:completionTime:error:] | -[IOGPUMetalCommandBuffer didCompleteWithStartTime:endTime:error:] | IOGPUMetalCommandBufferStorageDealloc | IOGPUMetalCommandBufferStorageReset | -[MTLResourceList releaseAllObjectsAndReset] | -[_MTLCommandBuffer didCompleteWithStartTime:endTime:error:] | invocation function for block in CA::OGL::MetalContext::prepare_new_command_buffer() | -[_MTLCommandQueue _submitAvailableCommandBuffers]
+      7/7813  com.apple.coreanimation.frameinfo.external-0
+               1 IOMobileFramebufferSwapWait  (IOMobileFramebuffer)
+               1 -[CAWindowServerDisplay maximumFrameTime]  (QuartzCore)
+               1 __CFSearchStringROM  (CoreFoundation)
+           hits: CA::WindowServer::IOMFBServer::frame_info_thread_body(void*) | CFRunLoopRun | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSource1 | FrameInfoNotifyFuncIOShq | PackAndDispatchFrameInfoNotifictionData
+      7/7813  com.apple.coreanimation.cursor.external-0
+               1 mach_msg  (libsystem_kernel.dylib)
+               1 __CFRunLoopServiceMachPort  (CoreFoundation)
+               1 AutoreleasePoolPage::releaseUntil(objc_object**)  (libobjc.A.dylib)
+           hits: CA::WindowServer::IOMFBServer::cursor_thread_body(void*) | CFRunLoopRun | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSource1
+      7/7813  com.apple.windowserver.root_queue
+               2 iokit_user_client_trap  (IOKit)
+               2 _dispatch_lane_serial_drain  (libdispatch.dylib)
+               1 invocation function for block in CA::OGL::MetalContext::prepare_new_command_buffer()  (QuartzCore)
+           hits: -[_MTLCommandQueue commandBufferDidComplete:startTime:completionTime:error:] | -[IOGPUMetalCommandBuffer didCompleteWithStartTime:endTime:error:] | -[_MTLCommandBuffer didCompleteWithStartTime:endTime:error:] | invocation function for block in CA::OGL::MetalContext::prepare_new_command_buffer() | IOGPUMetalCommandBufferStorageDealloc | IOGPUMetalCommandBufferStorageReset | _iogpuMetalCommandBufferStorageReleaseExtraResources(IOGPUMetalCommandBufferStorage*) | -[_MTLCommandQueue _submitAvailableCommandBuffers]
+      7/7813  com.apple.windowserver.root_queue
+               3 iokit_user_client_trap  (IOKit)
+               1 _dispatch_semaphore_wait_slow  (libdispatch.dylib)
+               1 objc_destructInstance_nonnull_realized(objc_object*)  (libobjc.A.dylib)
+           hits: -[_MTLCommandQueue _submitAvailableCommandBuffers] | -[IOGPUMetalCommandQueue submitCommandBuffers:count:] | -[IOGPUMetalCommandQueue _submitCommandBuffers:count:]
+      5/7813  (unnamed)
+               2 __WSDataTimelinePushWindowStateForCurrentTime_block_invoke  (SkyLight)
+               1 <deduplicated_symbol>  (SkyLight)
+               1 <deduplicated_symbol>  (SkyLight)
+      3/7813  com.apple.coreanimation.display.external-0
+               1 __CFRunLoopDoSource1  (CoreFoundation)
+               1 mk_timer_cancel  (libsystem_kernel.dylib)
+               1 __CFRunLoopRun  (CoreFoundation)
+           hits: CA::WindowServer::IOMFBServer::thread_body(void*) | CFRunLoopRun | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSource1
+      2/7813  com.apple.windowserver.root_queue
+               1 objc::DenseMapBase<objc::DenseMap<DisguisedPtr<objc_object>, objc::DenseMap<void const*, objc::ObjcAssociation, objc::DenseMapValueInfo<objc::ObjcAssociation>, objc::DenseMapInfo<void const*>, objc::detail::DenseMapPair<void const*, objc::ObjcAssociation>>, objc::DenseMapValueInfo<objc::DenseMap<void const*, objc::ObjcAssociation, objc::DenseMapValueInfo<objc::ObjcAssociation>, objc::DenseMapInfo<void const*>, objc::detail::DenseMapPair<void const*, objc::ObjcAssociation>>>, objc::DenseMapInfo<DisguisedPtr<objc_object>>, objc::detail::DenseMapPair<DisguisedPtr<objc_object>, objc::DenseMap<void const*, objc::ObjcAssociation, objc::DenseMapValueInfo<objc::ObjcAssociation>, objc::DenseMapInfo<void const*>, objc::detail::DenseMapPair<void const*, objc::ObjcAssociation>>>>, DisguisedPtr<objc_object>, objc::DenseMap<void const*, objc::ObjcAssociation, objc::DenseMapValueInfo<objc::ObjcAssociation>, objc::DenseMapInfo<void const*>, objc::detail::DenseMapPair<void const*, objc::ObjcAssociation>>, objc::DenseMapValueInfo<objc::DenseMap<void const*, objc::ObjcAssociation, objc::DenseMapValueInfo<objc::ObjcAssociation>, objc::DenseMapInfo<void const*>, objc::detail::DenseMapPair<void const*, objc::ObjcAssociation>>>, objc::DenseMapInfo<DisguisedPtr<objc_object>>, objc::detail::DenseMapPair<DisguisedPtr<objc_object>, objc::DenseMap<void const*, objc::ObjcAssociation, objc::DenseMapValueInfo<objc::ObjcAssociation>, objc::DenseMapInfo<void const*>, objc::detail::DenseMapPair<void const*, objc::ObjcAssociation>>>>::LookupBucketFor<DisguisedPtr<objc_object>>(DisguisedPtr<objc_object> const&, objc::detail::DenseMapPair<DisguisedPtr<objc_object>, objc::DenseMap<void const*, objc::ObjcAssociation, objc::DenseMapValueInfo<objc::ObjcAssociation>, objc::DenseMapInfo<void const*>, objc::detail::DenseMapPair<void const*, objc::ObjcAssociation>>> const*&) const  (libobjc.A.dylib)
+               1 iokit_user_client_trap  (IOKit)
+           hits: invocation function for block in CA::OGL::MetalContext::delete_image(CA::OGL::Image*) | -[IOGPUMetalTexture dealloc] | -[IOGPUMetalResource dealloc]
+

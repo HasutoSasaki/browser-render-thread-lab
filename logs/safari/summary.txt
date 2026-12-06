@@ -1,0 +1,90 @@
+## Safari (20503)  threads=14
+     24/2589  CVDisplayLink
+               4 realtime_data_for_display(int, bool)  (SkyLight)
+               3 CVCGDisplayLink::updateDisplayTiming()  (CoreVideo)
+               2 CVHWTime::update(double, bool*, bool*)  (CoreVideo)
+           hits: CVDisplayLink::runIOThread() | CVDisplayLink::waitUntil(unsigned long long) | CVCGDisplayLink::getDisplayTimes(unsigned long long*, unsigned long long*, unsigned long long*) | CVCGDisplayLink::updateDisplayTiming() | SLSDisplayGetCurrentVBLDelta | WS::RealtimeDisplayDataMapping::data() | SLSDisplayGetPriorVBLTime | WS::RealtimeDisplayDataMapping::shmem()
+     24/24    com.apple.WebBookmarks.WBTabCollection.databaseQueue.0x9953b98b0
+               9 guarded_pwrite_np  (libsystem_kernel.dylib)
+               3 __fcntl  (libsystem_kernel.dylib)
+               2 pread  (libsystem_kernel.dylib)
+           hits: pagerWalFrames
+     11/2589  com.apple.main-thread
+               1 _xzm_xzone_malloc_tiny  (libsystem_malloc.dylib)
+               1 weak_entry_insert(weak_table_t*, weak_entry_t*)  (libobjc.A.dylib)
+               1 WTF::Detail::CallableWrapper<WKPageCopySessionState::$_0, bool, WebKit::WebBackForwardListItem&>::call(WebKit::WebBackForwardListItem&)  (WebKit)
+           hits: _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoTimers | __CFRunLoopDoTimer | __CFRunLoopDoSources0 | __CFRunLoopDoSource0 | WTF::RunLoop::performWork(void*)
+      1/2589  JavaScriptCore libpas scavenger
+               1 pas_thread_local_cache_for_all  (JavaScriptCore)
+      1/1     com.apple.xpc.activity
+               1 __xpc_activity_find_registration  (libxpc.dylib)
+
+## com.apple.WebKit.Networking (20526)  threads=8
+      1/2665  com.apple.main-thread
+               1 WebCore::Cookie::Cookie(NSHTTPCookie*)  (WebCore)
+           hits: -[NSRunLoop(NSRunLoop) run] | -[NSRunLoop(NSRunLoop) runMode:beforeDate:] | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSources0 | __CFRunLoopDoSource0 | WTF::RunLoop::performWork(void*)
+      1/1     com.apple.IPC.ReceiveQueue
+               1 IPC::Connection::SyncMessageState::processIncomingMessage(IPC::Connection&, WTF::UniqueRef<IPC::Decoder>&)  (WebKit)
+      1/1     com.apple.network.connections
+               1 _CFRelease  (CoreFoundation)
+      1/1     com.apple.WebKit.Storage.persistent
+               1 recompute_size_lookup  (JavaScriptCore)
+
+## com.apple.WebKit.Networking (4420)  threads=3
+  (all idle)
+
+## com.apple.WebKit.GPU (57687)  threads=5
+  (all idle)
+
+## com.apple.WebKit.Networking (57695)  threads=3
+  (all idle)
+
+## com.apple.WebKit.WebContent (57707)  threads=4
+  (all idle)
+
+## com.apple.WebKit.GPU (67342)  threads=7
+  (all idle)
+
+## com.apple.WebKit.Networking (67343)  threads=4
+      2/2672  com.apple.main-thread
+               1 _CFRetain  (CoreFoundation)
+               1 objc_msgSend  (libobjc.A.dylib)
+           hits: -[NSRunLoop(NSRunLoop) run] | -[NSRunLoop(NSRunLoop) runMode:beforeDate:] | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSources0 | __CFRunLoopCollectSources0
+      1/2672  (unnamed)
+               1 _dispatch_workloop_worker_thread  (libdispatch.dylib)
+
+## com.apple.WebKit.WebContent (67344)  threads=13
+     17/2657  com.apple.main-thread
+               3 JSC::Heap::finalizeUnconditionalFinalizers()  (JavaScriptCore)
+               1 JSC::CodeBlock::finalizeUnconditionally(JSC::VM&, JSC::CollectionScope)  (JavaScriptCore)
+               1 JSC::RecordedStatuses::visitAggregate(JSC::AbstractSlotVisitor&)  (JavaScriptCore)
+           hits: -[NSRunLoop(NSRunLoop) run] | -[NSRunLoop(NSRunLoop) runMode:beforeDate:] | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoTimers | __CFRunLoopDoTimer | WTF::RunLoop::TimerBase::start(WTF::Seconds, bool)::$_0::__invoke(__CFRunLoopTimer*, void*)
+      6/2657  Heap Helper Thread
+               5 JSC::JSObject::visitChildren(JSC::JSCell*, JSC::SlotVisitor&)  (JavaScriptCore)
+               1 JSC::IsoCellSet::parallelNotEmptyMarkedBlockSource()::Task::run()  (JavaScriptCore)
+           hits: WTF::SharedTaskFunctor<void (), JSC::Heap::runBeginPhase(JSC::GCConductor)::$_1>::run() | JSC::SlotVisitor::drainFromShared(JSC::SlotVisitor::SharedDrainMode, WTF::MonotonicTime) | JSC::SlotVisitor::drain(WTF::MonotonicTime) | JSC::JSObject::visitChildren(JSC::JSCell*, JSC::SlotVisitor&) | JSC::MarkingConstraintSolver::runExecutionThread(JSC::SlotVisitor&, JSC::MarkingConstraintSolver::SchedulerPreference, WTF::ScopedLambda<std::optional<unsigned int> ()>) | JSC::IsoCellSet::parallelNotEmptyMarkedBlockSource()::Task::run()
+      2/2657  JavaScriptCore libpas scavenger
+               1 pas_thread_local_cache_for_all  (JavaScriptCore)
+               1 scavenger_thread_main  (JavaScriptCore)
+      1/2657  Heap Helper Thread
+               1 syscall_thread_switch  (libsystem_kernel.dylib)
+           hits: WTF::SharedTaskFunctor<void (), JSC::Heap::runBeginPhase(JSC::GCConductor)::$_1>::run() | JSC::SlotVisitor::drainFromShared(JSC::SlotVisitor::SharedDrainMode, WTF::MonotonicTime)
+      1/1560  (unnamed)
+               1 _pthread_tsd_cleanup  (libsystem_pthread.dylib)
+      1/1     com.apple.IPC.ReceiveQueue
+               1 __psynch_mutexdrop  (libsystem_kernel.dylib)
+           hits: CFRunLoopWakeUp
+
+## com.apple.WebKit.GPU (73543)  threads=9
+  (all idle)
+
+## com.apple.WebKit.WebContent (73544)  threads=12
+   2590/2590  com.apple.main-thread
+            1931 mach_absolute_time  (libsystem_kernel.dylib)
+             285 WebCore::jsPerformancePrototypeFunction_now(JSC::JSGlobalObject*, JSC::CallFrame*)  (WebCore)
+             101 WebCore::jsDOMWindow_performance(JSC::JSGlobalObject*, long long, JSC::PropertyName)  (WebCore)
+           hits: -[NSRunLoop(NSRunLoop) run] | -[NSRunLoop(NSRunLoop) runMode:beforeDate:] | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopDoTimers | __CFRunLoopDoTimer | WebCore::timerFired(__CFRunLoopTimer*, void*) | WTF::Detail::CallableWrapper<WebCore::Timer::Timer<WebKit::RemoteLayerTreeDrawingArea, WebKit::RemoteLayerTreeDrawingArea>(WebKit::RemoteLayerTreeDrawingArea&, void (WebKit::RemoteLayerTreeDrawingArea::*)())::'lambda'(), void>::call()
+
+## com.apple.WebKit.WebContent (73556)  threads=3
+  (all idle)
+

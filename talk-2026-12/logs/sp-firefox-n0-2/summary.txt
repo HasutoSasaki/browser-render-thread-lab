@@ -1,0 +1,160 @@
+## firefox (1647)  threads=71
+     31/7725  IPDL Background
+              17 __sendmsg  (libsystem_kernel.dylib)
+               2 -[NSAutoreleasePool drain]  (Foundation)
+               1 os_unfair_lock_unlock  (libsystem_platform.dylib)
+     21/7725  CVDisplayLink
+               4 __psynch_cvsignal  (libsystem_kernel.dylib)
+               3 malloc  (libmozglue.dylib)
+               1 mozilla::detail::ConditionVariableImpl::notify_one()  (libmozglue.dylib)
+           hits: CVDisplayLink::runIOThread() | CVDisplayLink::waitUntil(unsigned long long) | CVDisplayLink::performIO(CVTimeStamp*) | CVCGDisplayLink::getDisplayTimes(unsigned long long*, unsigned long long*, unsigned long long*) | CVCGDisplayLink::updateDisplayTiming() | SLSDisplayGetCurrentVBLDelta | WS::RealtimeDisplayDataMapping::data() | SLSDisplayGetPriorVBLTime
+     15/7725  com.apple.main-thread
+               1 ???  (XUL)
+               1 ???  (XUL)
+               1 ???  (XUL)
+           hits: _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSources0 | __CFRunLoopDoSource0
+     10/7725  IndexedDB IO #1
+               5 pread  (libsystem_kernel.dylib)
+               1 ???  (libnss3.dylib)
+               1 pread  (libsystem_kernel.dylib)
+      5/7725  glean.dispatcher
+               2 close  (libsystem_kernel.dylib)
+               1 __open  (libsystem_kernel.dylib)
+               1 os_unfair_lock_lock_with_options  (libsystem_platform.dylib)
+      3/7725  BgIOThreadPool #1
+               1 __rename  (libsystem_kernel.dylib)
+               1 stat  (libsystem_kernel.dylib)
+               1 __rename  (libsystem_kernel.dylib)
+      1/7725  IPC I/O Parent
+               1 ???  (XUL)
+      1/7725  TaskController #0
+               1 ???  (XUL)
+      1/7725  DOM Worker
+               1 ???  (XUL)
+      1/1631  (unnamed)
+               1 madvise  (libsystem_kernel.dylib)
+
+## Firefox GPU Helper (1681)  threads=30
+  (all idle)
+
+## plugin-container (1698)  threads=23
+   7612/7612  com.apple.main-thread
+            6702 mach_absolute_time  (libsystem_kernel.dylib)
+              51 ???  (XUL)
+              44 ???  (XUL)
+      2/7612  IPC I/O Child
+               1 ???  (XUL)
+               1 ???  (XUL)
+      2/7612  JS Watchdog
+               2 __sysctl  (libsystem_kernel.dylib)
+
+## plugin-container (1702)  threads=7
+  (all idle)
+
+## plugin-container (1705)  threads=25
+      6/7992  com.apple.main-thread
+               1 ???  (XUL)
+               1 ???  (XUL)
+               1 ???  (XUL)
+      1/7992  TaskController #0
+               1 DYLD-STUB$$pthread_mutex_unlock  (libmozglue.dylib)
+
+## plugin-container (1708)  threads=6
+  (all idle)
+
+## plugin-container (1709)  threads=27
+      6/7965  TaskController #1
+               1 ???  (XUL)
+               1 ???  (XUL)
+               1 ???  (XUL)
+      5/7965  DOM Worker
+               1 ???  (XUL)
+               1 ???  (XUL)
+               1 ???  (XUL)
+      3/7965  com.apple.main-thread
+               1 ???  (XUL)
+               1 madvise  (libsystem_kernel.dylib)
+               1 rand  (libsystem_c.dylib)
+      2/7965  TaskController #0
+               1 _platform_memset  (libsystem_platform.dylib)
+               1 ???  (XUL)
+      1/7965  TaskController #2
+               1 ???  (XUL)
+
+## plugin-container (1712)  threads=22
+      5/7993  com.apple.main-thread
+               1 DYLD-STUB$$PR_GetThreadPrivate  (XUL)
+               1 pthread_rwlock_rdlock  (libsystem_pthread.dylib)
+               1 __sendmsg  (libsystem_kernel.dylib)
+
+## plugin-container (1722)  threads=23
+      3/7991  com.apple.main-thread
+               1 ???  (XUL)
+               1 getrusage  (libsystem_kernel.dylib)
+               1 ???  (XUL)
+      1/7991  Timer
+               1 __psynch_cvsignal  (libsystem_kernel.dylib)
+
+## plugin-container (1723)  threads=21
+  (all idle)
+
+## plugin-container (1724)  threads=22
+  (all idle)
+
+## plugin-container (1733)  threads=22
+  (all idle)
+
+## WindowServer (WindowServer)  threads=21
+    363/7893  ws_main_thread
+              28 iokit_user_client_trap  (IOKit)
+               7 std::__hash_table<unsigned int>::__emplace_unique_key_args<unsigned int, unsigned int const&>(unsigned int const&, unsigned int const&)  (SkyLight)
+               5 CA::Render::Updater::prepare_layer0(CA::Render::Updater::GlobalState&, CA::Render::LayerNode*, CA::Render::Layer const*, CA::Render::Updater::LocalState0&, unsigned long long)  (QuartzCore)
+           hits: CGXUpdateDisplay | WS::Updater::UpdateDisplays(CGXConnection*, bool, std::vector<std::shared_ptr<WS::Displays::Display>>) | WS::Displays::SLCADisplay::render_update(WS::Displays::Update&, Compositor*, unsigned int, WSCompositeSourceLayer*) | CompositorMetal::CompositeLayersToDestination(WSCompositeSourceLayer*, WSCompositeDestination*, unsigned long long) | CompositorMetal::composite(WSCompositeSourceLayer*, WSCompositeDestination*, bool, bool) | MetalCompositeLayers | MetalCompositeLayer | __MetalCompositeLayer_block_invoke
+     54/7893  com.apple.coreanimation.render-server
+               5 _kernelrpc_mach_port_deallocate_trap  (libsystem_kernel.dylib)
+               5 __bsdthread_ctl  (libsystem_kernel.dylib)
+               2 CA::Render::Server::CmdStreamMsg::run(bool&, bool&, double&)  (QuartzCore)
+           hits: CA::Render::Server::server_thread(void*) | CA::Render::Context::apply_streams(CA::Render::Context::CommandStream**, unsigned long) | CA::Render::Server::CmdStreamMsg::run(bool&, bool&, double&) | CA::Render::Decoder::decode_object(CA::Render::Type) | CA::Render::Layer::Layer(CA::Render::Decoder*) | CA::Render::Decoder::decode_object(unsigned long, CA::Render::Type const*) | CA::Render::Surface::decode(CA::Render::Decoder*) | CA::Render::Texture::decode(CA::Render::Decoder*)
+     15/7893  (unnamed)
+               1 _xpc_is_cyclic_helper  (libxpc.dylib)
+               1 object_getClass  (libobjc.A.dylib)
+               1 _xpc_is_cyclic_helper  (libxpc.dylib)
+     11/7893  com.apple.coreanimation.frameinfo.external-0
+               2 _platform_memset  (libsystem_platform.dylib)
+               1 semaphore_signal_trap  (libsystem_kernel.dylib)
+               1 <deduplicated_symbol>  (QuartzCore)
+           hits: CA::WindowServer::IOMFBServer::frame_info_thread_body(void*) | CFRunLoopRun | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSource1 | FrameInfoNotifyFuncIOShq | PackAndDispatchFrameInfoNotifictionData
+     10/7893  com.apple.coreanimation.display.external-0
+               1 CAHostTimeWithTime  (QuartzCore)
+               1 mk_timer_arm_leeway  (libsystem_kernel.dylib)
+               1 mk_timer_cancel  (libsystem_kernel.dylib)
+           hits: CA::WindowServer::IOMFBServer::thread_body(void*) | CFRunLoopRun | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSource1
+     10/7893  com.apple.coreanimation.cursor.external-0
+               2 CA::WindowServer::IOMFBServer::cursor_callback(_CADisplayTimer*, unsigned long long, unsigned long long, unsigned long long, void*)  (QuartzCore)
+               1 -[_MTLDevice supportsFamily:]  (Metal)
+               1 CA::WindowServer::IOMFBDisplay::refresh_rate() const  (QuartzCore)
+           hits: CA::WindowServer::IOMFBServer::cursor_thread_body(void*) | CFRunLoopRun | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSource1 | -[_MTLDevice supportsFamily:] | CA::WindowServer::IOMFBDisplay::refresh_rate() const
+      9/7893  com.apple.windowserver.root_queue
+               2 iokit_user_client_trap  (IOKit)
+               1 _kernelrpc_mach_port_mod_refs_trap  (libsystem_kernel.dylib)
+               1 -[_MTLCommandBuffer didCompleteWithStartTime:endTime:error:]  (Metal)
+           hits: -[_MTLCommandQueue commandBufferDidComplete:startTime:completionTime:error:] | -[IOGPUMetalCommandBuffer didCompleteWithStartTime:endTime:error:] | -[_MTLCommandBuffer didCompleteWithStartTime:endTime:error:] | -[_MTLSharedEvent dealloc] | -[IOSurfaceSharedEvent dealloc] | IOGPUMetalCommandBufferStorageDealloc | IOGPUMetalCommandBufferStorageReset | -[MTLResourceList releaseAllObjectsAndReset]
+      6/6112  (unnamed)
+               3 __WSDataTimelinePushWindowStateForCurrentTime_block_invoke  (SkyLight)
+               1 <deduplicated_symbol>  (SkyLight)
+               1 objc_msgSend  (libobjc.A.dylib)
+      4/7893  com.apple.windowserver.root_queue
+               1 CGXCurrentEventFlags  (SkyLight)
+               1 std::__hash_table<std::__hash_value_type<unsigned int, Legacy::WSUpdatePreviousMCTRecord>>::__emplace_unique_key_args<unsigned int, std::piecewise_construct_t const&, std::tuple<unsigned int const&>, std::tuple<>>(unsigned int const&, std::piecewise_construct_t const&, std::tuple<unsigned int const&>&&, std::tuple<>&&)  (SkyLight)
+               1 objc_msgSend  (libobjc.A.dylib)
+           hits: invocation function for block in display_present_handler(DisplayPresentInfo) | -[_MTLCommandQueue _submitAvailableCommandBuffers] | -[IOGPUMetalCommandQueue submitCommandBuffers:count:] | -[IOGPUMetalCommandQueue _submitCommandBuffers:count:]
+      3/7893  (unnamed)
+               1 -[HIDAnalyticsHistogramEventField setIntegerValue:]  (HIDAnalytics)
+               1 -[__NSArrayM objectAtIndex:]  (CoreFoundation)
+               1 ???  (IOHIDEventServicePlugin)
+      3/6598  com.apple.windowserver.root_queue
+               1 std::__hash_table<std::__hash_value_type<unsigned int, Legacy::WSUpdatePreviousMCTRecord>>::__emplace_unique_key_args<unsigned int, std::piecewise_construct_t const&, std::tuple<unsigned int const&>, std::tuple<>>(unsigned int const&, std::piecewise_construct_t const&, std::tuple<unsigned int const&>&&, std::tuple<>&&)  (SkyLight)
+               1 _xzm_xzone_malloc_tiny  (libsystem_malloc.dylib)
+               1 _xzm_free  (libsystem_malloc.dylib)
+           hits: invocation function for block in display_present_handler(DisplayPresentInfo)
+

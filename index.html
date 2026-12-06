@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<title>browser-render-thread-lab</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 24px; }
+  .track { position: relative; height: 60px; width: 420px; border: 1px solid #999; margin: 12px 0; }
+  .box { position: absolute; top: 5px; left: 0; width: 50px; height: 50px; }
+  #a { background: #2563eb; animation: move-transform 1s linear infinite alternate; }
+  #b { background: #dc2626; animation: move-left 1s linear infinite alternate; }
+  #c { background: #16a34a; }
+  @keyframes move-transform { to { transform: translateX(370px); } }
+  @keyframes move-left { to { left: 370px; } }
+</style>
+<h1>Main Thread を止めても動くのはどれ？</h1>
+<p>A（青）: CSS <code>transform</code> ／ B（赤）: CSS <code>left</code> ／ C（緑）: JavaScript で <code>transform</code></p>
+<div class="track"><div class="box" id="a"></div></div>
+<div class="track"><div class="box" id="b"></div></div>
+<div class="track"><div class="box" id="c"></div></div>
+<p>requestAnimationFrame の回数: <span id="count">0</span> <strong id="state"></strong></p>
+<button id="btn">Main Thread を止める</button>
+<script>
+  // ?block=<ms> で止める長さ、?delay=<ms> を付けると読み込み後に自動で止める
+  const q = new URLSearchParams(location.search);
+  const blockMs = Number(q.get('block') ?? 10000);
+  const delayMs = q.get('delay');
+
+  let n = 0;
+  const count = document.getElementById('count');
+  const c = document.getElementById('c');
+  // C は毎フレーム JavaScript で位置を計算する（A と同じ 1 秒で往復）
+  (function tick(now) {
+    count.textContent = ++n;
+    const t = (now / 1000) % 2;
+    const x = (t < 1 ? t : 2 - t) * 370;
+    c.style.transform = `translateX(${x}px)`;
+    requestAnimationFrame(tick);
+  })(performance.now());
+
+  function block() {
+    document.getElementById('state').textContent = `${blockMs}ms 止めています...`;
+    // 上の表示を 1 フレーム描いてから止める
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      const end = performance.now() + blockMs;
+      while (performance.now() < end) {}
+      document.getElementById('state').textContent = '止め終わりました';
+    }));
+  }
+  document.getElementById('btn').onclick = block;
+  if (delayMs !== null) setTimeout(block, Number(delayMs));
+</script>

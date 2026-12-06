@@ -1,0 +1,200 @@
+# talk-2026-12/logs/sp-chrome-n0-1/raw/95571.txt  load=0x124a40000  busy=48
+
+3 回
+    base::(anonymous namespace)::ThreadFunc(void*) + 212
+    blink::scheduler::NonMainThreadImpl::SimpleThreadImpl::Run() + 484
+    base::RunLoop::Run(base::Location const&) + 276
+    base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::Run(bool, base::TimeDelta) + 220
+    base::MessagePumpKqueue::Run(base::MessagePump::Delegate*) + 1556
+    non-virtual thunk to base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::DoWork() + 1808
+    base::DeadlineTimer::OnScheduledTaskInvoked() + 40
+    cc::Scheduler::OnBeginImplFrameDeadline() + 168
+    cc::Scheduler::FinishImplFrame() + 148
+    cc::Scheduler::SendDidNotProduceFrame(viz::BeginFrameArgs const&, cc::FrameSkippedReason) + 116
+    cc::LayerTreeHostImpl::DidNotProduceFrame(viz::BeginFrameAck const&, cc::FrameSkippedReason) + 80
+    cc::mojo_embedder::AsyncLayerTreeFrameSink::DidNotProduceFrame(viz::BeginFrameAck const&, cc::FrameSkippedReason) + 204
+    viz::mojom::CompositorFrameSinkProxy::DidNotProduceFrame(viz::BeginFrameAck const&) + 264
+    mojo::internal::SendMojoMessage(mojo::MessageReceiver&, mojo::Message&) + 92
+    mojo::InterfaceEndpointClient::Accept(mojo::Message*) + 1168
+    ipcz::Router::Put(absl::Span<unsigned char const>, absl::Span<unsigned long const>) + 1712
+    ipcz::RemoteRouterLink::AcceptParcel(std::__Cr::unique_ptr<ipcz::Parcel, std::__Cr::default_delete<ipcz::Parcel>>) + 1580
+    mojo::core::ipcz_driver::Transport::Transmit(base::span<unsigned char const, 18446744073709551615ul, unsigned char const*>, base::span<unsigned long const, 1844
+    mojo::core::(anonymous namespace)::ChannelMac::Write(std::__Cr::unique_ptr<mojo::core::Channel::Message, std::__Cr::default_delete<mojo::core::Channel::Message>
+    mach_msg  (in libsystem_kernel.dylib)
+    mach_msg_overwrite  (in libsystem_kernel.dylib)
+    mach_msg2_internal  (in libsystem_kernel.dylib)
+    mach_msg2_trap  (in libsystem_kernel.dylib)
+
+2 回
+    base::(anonymous namespace)::ThreadFunc(void*) + 212
+    blink::scheduler::NonMainThreadImpl::SimpleThreadImpl::Run() + 484
+    base::RunLoop::Run(base::Location const&) + 276
+    base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::Run(bool, base::TimeDelta) + 220
+    base::MessagePumpKqueue::Run(base::MessagePump::Delegate*) + 1556
+    non-virtual thunk to base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::DoWork() + 1808
+    base::DeadlineTimer::OnScheduledTaskInvoked() + 40
+    cc::Scheduler::OnBeginImplFrameDeadline() + 168
+    cc::Scheduler::FinishImplFrame() + 148
+    cc::Scheduler::SendDidNotProduceFrame(viz::BeginFrameArgs const&, cc::FrameSkippedReason) + 132
+    cc::CompositorFrameReportingController::SetPartialUpdateDeciderWhenWaitingOnMain(std::__Cr::unique_ptr<cc::CompositorFrameReporter, std::__Cr::default_delete<cc
+    cc::CompositorFrameReporter::AdoptReporter(std::__Cr::unique_ptr<cc::CompositorFrameReporter, std::__Cr::default_delete<cc::CompositorFrameReporter>>) + 656
+    std::__Cr::deque<std::__Cr::unique_ptr<cc::CompositorFrameReporter, std::__Cr::default_delete<cc::CompositorFrameReporter>>, std::__Cr::allocator<std::__Cr::uni
+    void std::__Cr::__destroy_at[abi:sqn240000]<std::__Cr::unique_ptr<cc::CompositorFrameReporter, std::__Cr::default_delete<cc::CompositorFrameReporter>>>(std::__C
+    ChromeMain  (in Google Chrome Framework) + 15222576,15223040  [0x1258c92d4,0x1258c94a4]
+
+2 回
+    base::(anonymous namespace)::ThreadFunc(void*) + 212
+    blink::scheduler::NonMainThreadImpl::SimpleThreadImpl::Run() + 484
+    base::RunLoop::Run(base::Location const&) + 276
+    base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::Run(bool, base::TimeDelta) + 220
+    base::MessagePumpKqueue::Run(base::MessagePump::Delegate*) + 1556
+    non-virtual thunk to base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::DoWork() + 1808
+    base::DeadlineTimer::OnScheduledTaskInvoked() + 40
+    cc::Scheduler::OnBeginImplFrameDeadline() + 168
+    cc::Scheduler::FinishImplFrame() + 148
+    cc::Scheduler::SendDidNotProduceFrame(viz::BeginFrameArgs const&, cc::FrameSkippedReason) + 132
+    cc::CompositorFrameReportingController::SetPartialUpdateDeciderWhenWaitingOnMain(std::__Cr::unique_ptr<cc::CompositorFrameReporter, std::__Cr::default_delete<cc
+    ChromeMain  (in Google Chrome Framework) + 25422036,39153880  [0x126283478,0x126f9bc7c]
+
+2 回
+    base::(anonymous namespace)::ThreadFunc(void*) + 212
+    blink::scheduler::NonMainThreadImpl::SimpleThreadImpl::Run() + 484
+    base::RunLoop::Run(base::Location const&) + 276
+    base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::Run(bool, base::TimeDelta) + 220
+    base::MessagePumpKqueue::Run(base::MessagePump::Delegate*) + 1556
+    non-virtual thunk to base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::DoWork() + 1808
+    base::DeadlineTimer::OnScheduledTaskInvoked() + 40
+    ChromeMain  (in Google Chrome Framework) + 72952360,72952368  [0x128fd75cc,0x128fd75d4]
+
+2 回
+    base::(anonymous namespace)::ThreadFunc(void*) + 212
+    blink::scheduler::NonMainThreadImpl::SimpleThreadImpl::Run() + 484
+    base::RunLoop::Run(base::Location const&) + 276
+    base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::Run(bool, base::TimeDelta) + 220
+    base::MessagePumpKqueue::Run(base::MessagePump::Delegate*) + 1556
+    non-virtual thunk to base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::DoWork() + 1808
+    void base::internal::CancelableCallbackImpl<base::OnceCallback<void ()>>::ForwardOnce<>() + 128
+    cc::Scheduler::HandlePendingBeginFrame() + 316
+    cc::Scheduler::BeginImplFrameWithDeadline(viz::BeginFrameArgs const&) + 684
+    cc::Scheduler::BeginImplFrame(viz::BeginFrameArgs const&, base::TimeTicks) + 128
+    cc::CompositorFrameReportingController::WillBeginImplFrame(viz::BeginFrameArgs const&, bool) + 184
+    cc::CompositorFrameReporter::CompositorFrameReporter(std::__Cr::bitset<16ul> const&, viz::BeginFrameArgs const&, bool, bool, cc::FrameInfo::SmoothThread, cc::Fr
+    cc::FrameSorter::AddNewFrame(viz::BeginFrameArgs const&) + 548
+    ChromeMain  (in Google Chrome Framework) + 1034968,1035224  [0x124b4167c,0x124b4177c]
+
+2 回
+    base::(anonymous namespace)::ThreadFunc(void*) + 212
+    blink::scheduler::NonMainThreadImpl::SimpleThreadImpl::Run() + 484
+    base::RunLoop::Run(base::Location const&) + 276
+    base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::Run(bool, base::TimeDelta) + 220
+    base::MessagePumpKqueue::Run(base::MessagePump::Delegate*) + 1556
+    non-virtual thunk to base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::DoWork() + 1808
+    void base::internal::CancelableCallbackImpl<base::OnceCallback<void ()>>::ForwardOnce<>() + 128
+    cc::Scheduler::HandlePendingBeginFrame() + 316
+    cc::Scheduler::BeginImplFrameWithDeadline(viz::BeginFrameArgs const&) + 684
+    cc::Scheduler::BeginImplFrame(viz::BeginFrameArgs const&, base::TimeTicks) + 148
+    cc::LayerTreeHostImpl::WillBeginImplFrame(viz::BeginFrameArgs const&) + 416
+    ChromeMain  (in Google Chrome Framework) + 14221916,14715976  [0x1257d4e00,0x12584d7ec]
+
+2 回
+    base::(anonymous namespace)::ThreadFunc(void*) + 212
+    blink::scheduler::NonMainThreadImpl::SimpleThreadImpl::Run() + 484
+    base::RunLoop::Run(base::Location const&) + 276
+    base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::Run(bool, base::TimeDelta) + 220
+    base::MessagePumpKqueue::Run(base::MessagePump::Delegate*) + 1472
+    non-virtual thunk to mojo::core::(anonymous namespace)::ChannelMac::OnMachMessageReceived(unsigned int) (.adc601f6d88155ae4c0ed5592ccbf327) + 1604
+    mojo::core::Channel::TryDispatchMessage(base::span<char const, 18446744073709551615ul, char const*>, std::__Cr::optional<std::__Cr::vector<mojo::PlatformHandle,
+    ipcz::msg::NodeMessageListener::OnTransportMessage(ipcz::DriverTransport::RawMessage const&, ipcz::DriverTransport const&, unsigned long) + 260
+    ipcz::NodeLink::OnAcceptParcel(ipcz::msg::AcceptParcel&) + 1212
+    ipcz::Router::AcceptInboundParcel(std::__Cr::unique_ptr<ipcz::Parcel, std::__Cr::default_delete<ipcz::Parcel>>) + 1688
+    mojo::core::ipcz_driver::MojoTrap::TrapEventHandler(IpczTrapEvent const*) + 1312
+    base::internal::Invoker<base::internal::FunctorTraits<void (mojo::Connector::* const&)(char const*, unsigned int), mojo::Connector*, char const* const&>, base::
+    mojo::MessageDispatcher::Accept(mojo::Message*) + 944
+    mojo::internal::MultiplexRouter::Accept(mojo::Message*) + 1412
+    mojo::InterfaceEndpointClient::HandleIncomingMessage(mojo::Message*) + 1712
+    viz::mojom::CompositorFrameSinkClientStubDispatch::Accept(viz::mojom::CompositorFrameSinkClient*, mojo::Message*) + 1000
+    cc::mojo_embedder::AsyncLayerTreeFrameSink::OnBeginFrame(viz::BeginFrameArgs const&, base::flat_map<unsigned int, viz::FrameTimingDetails, std::__Cr::less<void>
+    cc::Scheduler::OnBeginFrame(viz::BeginFrameArgs const&) + 0
+
+2 回
+    base::(anonymous namespace)::ThreadFunc(void*) + 212
+    blink::scheduler::NonMainThreadImpl::SimpleThreadImpl::Run() + 484
+    base::RunLoop::Run(base::Location const&) + 276
+    base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::Run(bool, base::TimeDelta) + 220
+    base::MessagePumpKqueue::Run(base::MessagePump::Delegate*) + 1472
+    non-virtual thunk to mojo::core::(anonymous namespace)::ChannelMac::OnMachMessageReceived(unsigned int) (.adc601f6d88155ae4c0ed5592ccbf327) + 1604
+    mojo::core::Channel::TryDispatchMessage(base::span<char const, 18446744073709551615ul, char const*>, std::__Cr::optional<std::__Cr::vector<mojo::PlatformHandle,
+    ipcz::msg::NodeMessageListener::OnTransportMessage(ipcz::DriverTransport::RawMessage const&, ipcz::DriverTransport const&, unsigned long) + 260
+    ipcz::NodeLink::OnAcceptParcel(ipcz::msg::AcceptParcel&) + 1212
+    ChromeMain  (in Google Chrome Framework) + 12932668,12933212  [0x12569a1e0,0x12569a400]
+
+1 回
+    base::(anonymous namespace)::ThreadFunc(void*) + 212
+    blink::scheduler::NonMainThreadImpl::SimpleThreadImpl::Run() + 484
+    base::RunLoop::Run(base::Location const&) + 276
+    base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::Run(bool, base::TimeDelta) + 220
+    base::MessagePumpKqueue::Run(base::MessagePump::Delegate*) + 1556
+    non-virtual thunk to base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::DoWork() + 1808
+    base::DeadlineTimer::OnScheduledTaskInvoked() + 40
+    cc::Scheduler::OnBeginImplFrameDeadline() + 168
+    cc::Scheduler::FinishImplFrame() + 148
+    cc::Scheduler::SendDidNotProduceFrame(viz::BeginFrameArgs const&, cc::FrameSkippedReason) + 116
+    cc::LayerTreeHostImpl::DidNotProduceFrame(viz::BeginFrameAck const&, cc::FrameSkippedReason) + 80
+    cc::mojo_embedder::AsyncLayerTreeFrameSink::DidNotProduceFrame(viz::BeginFrameAck const&, cc::FrameSkippedReason) + 204
+    viz::mojom::CompositorFrameSinkProxy::DidNotProduceFrame(viz::BeginFrameAck const&) + 264
+    mojo::internal::SendMojoMessage(mojo::MessageReceiver&, mojo::Message&) + 92
+    mojo::InterfaceEndpointClient::Accept(mojo::Message*) + 1168
+    ipcz::Router::Put(absl::Span<unsigned char const>, absl::Span<unsigned long const>) + 232
+
+1 回
+    base::(anonymous namespace)::ThreadFunc(void*) + 212
+    blink::scheduler::NonMainThreadImpl::SimpleThreadImpl::Run() + 484
+    base::RunLoop::Run(base::Location const&) + 276
+    base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::Run(bool, base::TimeDelta) + 220
+    base::MessagePumpKqueue::Run(base::MessagePump::Delegate*) + 1556
+    non-virtual thunk to base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::DoWork() + 1808
+    base::DeadlineTimer::OnScheduledTaskInvoked() + 40
+    cc::Scheduler::OnBeginImplFrameDeadline() + 168
+    cc::Scheduler::FinishImplFrame() + 148
+    cc::Scheduler::SendDidNotProduceFrame(viz::BeginFrameArgs const&, cc::FrameSkippedReason) + 116
+    cc::LayerTreeHostImpl::DidNotProduceFrame(viz::BeginFrameAck const&, cc::FrameSkippedReason) + 80
+    cc::mojo_embedder::AsyncLayerTreeFrameSink::DidNotProduceFrame(viz::BeginFrameAck const&, cc::FrameSkippedReason) + 204
+    viz::mojom::CompositorFrameSinkProxy::DidNotProduceFrame(viz::BeginFrameAck const&) + 264
+    mojo::internal::SendMojoMessage(mojo::MessageReceiver&, mojo::Message&) + 92
+    mojo::InterfaceEndpointClient::Accept(mojo::Message*) + 132
+
+1 回
+    base::(anonymous namespace)::ThreadFunc(void*) + 212
+    blink::scheduler::NonMainThreadImpl::SimpleThreadImpl::Run() + 484
+    base::RunLoop::Run(base::Location const&) + 276
+    base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::Run(bool, base::TimeDelta) + 220
+    base::MessagePumpKqueue::Run(base::MessagePump::Delegate*) + 1556
+    non-virtual thunk to base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::DoWork() + 1808
+    base::DeadlineTimer::OnScheduledTaskInvoked() + 40
+    cc::Scheduler::OnBeginImplFrameDeadline() + 168
+    cc::Scheduler::FinishImplFrame() + 148
+    cc::Scheduler::SendDidNotProduceFrame(viz::BeginFrameArgs const&, cc::FrameSkippedReason) + 116
+    cc::LayerTreeHostImpl::DidNotProduceFrame(viz::BeginFrameAck const&, cc::FrameSkippedReason) + 80
+    cc::mojo_embedder::AsyncLayerTreeFrameSink::DidNotProduceFrame(viz::BeginFrameAck const&, cc::FrameSkippedReason) + 204
+    viz::mojom::CompositorFrameSinkProxy::DidNotProduceFrame(viz::BeginFrameAck const&) + 100
+    mojo::internal::Buffer::Allocate(unsigned long) + 292
+    operator new[](unsigned long) + 140
+    void* partition_alloc::PartitionRoot::Alloc<(partition_alloc::internal::AllocFlags)16>(unsigned long, char const*) + 352
+
+1 回
+    base::(anonymous namespace)::ThreadFunc(void*) + 212
+    blink::scheduler::NonMainThreadImpl::SimpleThreadImpl::Run() + 484
+    base::RunLoop::Run(base::Location const&) + 276
+    base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::Run(bool, base::TimeDelta) + 220
+    base::MessagePumpKqueue::Run(base::MessagePump::Delegate*) + 1556
+    non-virtual thunk to base::sequence_manager::internal::ThreadControllerWithMessagePumpImpl::DoWork() + 1808
+    base::DeadlineTimer::OnScheduledTaskInvoked() + 40
+    cc::Scheduler::OnBeginImplFrameDeadline() + 168
+    cc::Scheduler::FinishImplFrame() + 148
+    cc::Scheduler::SendDidNotProduceFrame(viz::BeginFrameArgs const&, cc::FrameSkippedReason) + 116
+    cc::LayerTreeHostImpl::DidNotProduceFrame(viz::BeginFrameAck const&, cc::FrameSkippedReason) + 80
+    cc::mojo_embedder::AsyncLayerTreeFrameSink::DidNotProduceFrame(viz::BeginFrameAck const&, cc::FrameSkippedReason) + 204
+    viz::mojom::CompositorFrameSinkProxy::DidNotProduceFrame(viz::BeginFrameAck const&) + 100
+    mojo::internal::Buffer::Allocate(unsigned long) + 364
+    void partition_alloc::PartitionRoot::FreeInUnknownRoot<(partition_alloc::internal::FreeFlags)2>(void*, ...) + 432
+sp-chrome-n0-1/raw/95571.txt 合計 48 {'アニメーションを進める (TickAnimations/Animate)': 0, '絵を出す (SubmitCompositorFrame/DrawLayers)': 0, '絵を出さない (DidNotProduceFrame)': 14, 'Main を待つ (WaitingOnMain)': 5, '入力 (Input)': 1}

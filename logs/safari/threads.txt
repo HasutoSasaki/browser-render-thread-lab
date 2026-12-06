@@ -1,0 +1,104 @@
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user  4420   ??    0.0 S    37T   0:00.83   0:00.39 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking
+               4420         0.0 S    37T   0:00.21   0:00.06 
+               4420         0.0 S    31T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 20503   ??    1.8 S    46T   2:54.44   3:11.02 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/MacOS/Safari
+              20503         0.0 S    46T   0:08.27   0:01.83 
+              20503         0.0 S    37T   0:00.03   0:00.04 
+              20503         0.0 S    46T   0:00.00   0:00.00 
+              20503         0.0 S    46T   0:00.05   0:00.02 
+              20503         0.0 S    31T   0:00.00   0:00.00 
+              20503         0.0 S    20T   0:00.02   0:00.01 
+              20503         0.0 S    37T   0:00.00   0:00.01 
+              20503         0.0 S    46T   0:00.01   0:00.01 
+              20503         0.0 S    20T   0:00.00   0:00.00 
+              20503         0.0 S    37T   0:00.01   0:00.01 
+              20503         0.1 S    54R   0:00.01   0:00.01 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 20526   ??    0.0 S    37T   0:05.41   0:02.91 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking
+              20526         0.0 S    37T   0:00.18   0:00.07 
+              20526         0.0 S    37T   0:00.00   0:00.00 
+              20526         0.0 S    20T   0:00.02   0:00.00 
+              20526         0.0 S    37T   0:00.02   0:00.01 
+              20526         0.0 S    31T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 57687   ??    0.0 S    47T   0:01.10   0:03.44 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU
+              57687         0.0 S    19T   0:00.00   0:00.00 
+              57687         0.0 S    55R   0:00.00   0:00.00 
+              57687         0.0 S    47T   0:00.17   0:00.04 
+              57687         0.0 S    61R   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 57695   ??    0.0 S    37T   0:01.20   0:00.32 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking
+              57695         0.0 S    37T   0:00.18   0:00.06 
+              57695         0.0 S    31T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 57707   ??    0.0 S     4T   0:05.64   0:07.36 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+              57707         0.0 S     4T   0:00.18   0:00.11 
+              57707         0.0 S     4T   0:00.01   0:00.00 
+              57707         0.0 S     4T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 67342   ??    0.0 S    47T   0:00.41   0:00.25 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU
+              67342         0.0 S    19T   0:00.00   0:00.00 
+              67342         0.0 S    55R   0:00.00   0:00.00 
+              67342         0.0 S    47T   0:02.29   0:01.92 
+              67342         0.0 S    20T   0:00.09   0:00.01 
+              67342         0.0 S    20T   0:00.04   0:00.00 
+              67342         0.0 S    61R   0:00.00   0:00.00 
+              67342         0.0 S    37T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 67343   ??    0.0 S    37T   0:00.56   0:00.27 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking
+              67343         0.0 S    37T   0:00.00   0:00.00 
+              67343         0.0 S    31T   0:00.01   0:00.00 
+              67343         0.0 S    37T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 67344   ??    0.0 S     4T   0:19.40   0:26.61 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+              67344         0.0 S     4T   0:02.85   0:11.54 
+              67344         0.0 S     4T   0:00.00   0:00.00 
+              67344         0.0 S     4T   0:00.01   0:00.00 
+              67344         0.0 S     4T   0:00.00   0:00.00 
+              67344         0.0 S     4T   0:00.00   0:00.00 
+              67344         0.0 S     4T   0:00.00   0:00.00 
+              67344         0.0 S     4T   0:00.00   0:00.00 
+              67344         0.0 S     4T   0:00.00   0:00.00 
+              67344         0.0 S     4T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 73543   ??    0.0 S    47T   0:00.08   0:00.11 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU
+              73543         0.0 S    20T   0:00.01   0:00.01 
+              73543         0.3 S    20T   0:00.04   0:00.04 
+              73543         0.0 S    37T   0:00.00   0:00.00 
+              73543         0.3 S    20T   0:00.07   0:00.05 
+              73543         0.0 S    19T   0:00.00   0:00.00 
+              73543         0.0 S    55R   0:00.00   0:00.00 
+              73543         0.4 S    47T   0:00.05   0:00.08 
+              73543         0.1 S    20T   0:00.03   0:00.03 
+              73543         0.0 S    31T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 73544   ??   78.0 R    47T   0:00.50   0:00.89 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+              73544         0.0 S    47T   0:00.00   0:00.00 
+              73544         0.0 S    47T   0:00.03   0:00.01 
+              73544         0.0 S    37T   0:00.00   0:00.01 
+              73544         0.0 S    31T   0:00.04   0:00.01 
+              73544         0.6 S    37T   0:00.02   0:00.00 
+              73544         0.0 S    37T   0:00.00   0:00.00 
+              73544         0.0 S    37T   0:00.00   0:00.00 
+              73544         0.0 S    37T   0:00.00   0:00.00 
+              73544         0.0 S    37T   0:00.00   0:00.00 
+              73544         0.5 S    37T   0:00.01   0:00.00 
+              73544         0.0 S    37T   0:00.00   0:00.00 
+
+USER            PID   TT   %CPU STAT PRI     STIME     UTIME COMMAND
+user 73556   ??    0.0 S    47T   0:00.02   0:00.03 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+              73556         0.0 S    47T   0:00.00   0:00.00 
+              73556         0.0 S    37T   0:00.00   0:00.00 
+

@@ -1,0 +1,136 @@
+## Google Chrome (72664)  threads=49
+    172/2501  CrBrowserMain
+               4 __sysctl  (libsystem_kernel.dylib)
+               2 _pthread_mutex_firstfit_lock_slow  (libsystem_pthread.dylib)
+               2 _kernelrpc_mach_vm_deallocate_trap  (libsystem_kernel.dylib)
+           hits: _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSources0 | __CFRunLoopDoSource0 | +[NSDisplayTiming(NSDisplayTimingCreation) displayTimingsForActiveScreens] | +[NSDisplayTiming(NSDisplayTimingCreation) displayTimingForScreenNumber:targetUpdateInterval:] | CA::Transaction::flush_as_runloop_observer(bool)
+     21/2501  com.apple.NSEventThread
+               5 _kernelrpc_mach_vm_deallocate_trap  (libsystem_kernel.dylib)
+               1 voucher_mach_msg_revert  (libdispatch.dylib)
+               1 __bsdthread_ctl  (libsystem_kernel.dylib)
+           hits: _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSource1
+      9/2501  ThreadPoolForegroundWorker
+               4 __rename  (libsystem_kernel.dylib)
+               3 __fcntl  (libsystem_kernel.dylib)
+               1 write  (libsystem_kernel.dylib)
+      5/2501  CompositorTileWorker1
+               1 ChromeMain  (Google Chrome Framework)
+               1 ChromeMain  (Google Chrome Framework)
+               1 ChromeMain  (Google Chrome Framework)
+      4/4     CA DispatchGroup
+               4 CABackingStoreCollect_(double, bool)  (QuartzCore)
+      3/2501  Chrome_IOThread
+               1 ChromeMain  (Google Chrome Framework)
+               1 ChromeMain  (Google Chrome Framework)
+               1 mach_absolute_time  (libsystem_kernel.dylib)
+      2/2501  ThreadPoolBackgroundWorker
+               1 __rename  (libsystem_kernel.dylib)
+               1 __open  (libsystem_kernel.dylib)
+      1/2501  HangWatcher
+               1 ChromeMain  (Google Chrome Framework)
+      1/1     app exceptions timeout queue
+               1 pthread_stack_frame_decode_np  (libsystem_pthread.dylib)
+
+## Google Chrome Helper (Aperitif) (72681)  threads=29
+     69/2533  VizCompositorThread
+               2 _platform_memcmp  (libsystem_platform.dylib)
+               2 ChromeMain  (Google Chrome Framework)
+               2 ChromeMain  (Google Chrome Framework)
+           hits: -[NSRunLoop(NSRunLoop) runMode:beforeDate:] | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSources0 | __CFRunLoopDoSource0 | __CFRunLoopDoObservers | __CFRunLoopPerCalloutARPEnd
+     60/2533  com.apple.main-thread
+               2 ChromeMain  (Google Chrome Framework)
+               2 ChromeMain  (Google Chrome Framework)
+               1 ChromeMain  (Google Chrome Framework)
+           hits: -[NSRunLoop(NSRunLoop) runMode:beforeDate:] | _CFRunLoopRunSpecificWithOptions | __CFRunLoopRun | __CFRunLoopServiceMachPort | __CFRunLoopDoSources0 | __CFRunLoopDoSource0 | IOSurfaceClientCopyValue | IOSurfaceClientUpdateNonBulkValueCache
+     43/2533  CVDisplayLink
+              15 mach_absolute_time  (libsystem_kernel.dylib)
+               8 mach_absolute_time  (libsystem_kernel.dylib)
+               5 _pthread_cond_wait  (libsystem_pthread.dylib)
+           hits: CVDisplayLink::runIOThread() | CVDisplayLink::waitUntil(unsigned long long) | CVDisplayLink::performIO(CVTimeStamp*) | CFRunLoopWakeUp | CVDisplayLink::getCurrentTime(CVTimeStamp*) | CVCGDisplayLink::getDisplayTimes(unsigned long long*, unsigned long long*, unsigned long long*) | CVCGDisplayLink::updateDisplayTiming() | SLSDisplayGetCurrentVBLDelta
+     11/2533  Chrome_ChildIOThread
+               2 ChromeMain  (Google Chrome Framework)
+               1 ChromeMain  (Google Chrome Framework)
+               1 ChromeMain  (Google Chrome Framework)
+           hits: CFRunLoopWakeUp
+      9/2533  ThreadPoolForegroundWorker
+               2 AGX::DynamicLoader<AGX::HAL200::Encoders, AGX::HAL200::Classes, AGX::HAL200::ObjClasses>::LinkInfo::initialize(AGCDeserializedReply const&, AGX::HAL200::Device&, char const*, bool)  (AGXMetalG16G_B0)
+               1 validateAIRVersion(unsigned int, unsigned int)  (Metal)
+               1 ChromeMain  (Google Chrome Framework)
+           hits: -[_MTLDevice newLibraryWithSource:options:compilerTask:error:] | MTLLibraryBuilder::newLibraryWithSource(id<MTLDevice>, NSString*, MTLCompileOptions*, bool, objc_object*, void (id<MTLLibrary>, NSError*) block_pointer) | MTLLibraryBuilder::newLibraryWithRequestDataAndHash(MTLLibraryRequestData&, MTLUINT256_t const&, objc_object*, void (id<MTLLibrary>, NSError*) block_pointer) | MTLLibraryBuilder::initLibraryContainerWithRequestData(MTLLibraryContainer*, MTLLibraryRequestData&, objc_object*, void () block_pointer) | MTLCompilerScheduler::buildRequest(unsigned int, MTLCompilerRequest*, bool, objc_object*, void (MTLCompilerError, NSObject<OS_dispatch_data>*, char const*) block_pointer) | MTLCompilerScheduler::buildRequest(unsigned int, std::shared_ptr<MTLCompilerRequest>, bool, objc_object*, void (MTLCompilerError, NSObject<OS_dispatch_data>*, char const*) block_pointer) | invocation function for block in initLibraryContainerWithRequestToArchive(id<MTLDeviceSPI>, MTLLibraryContainer*, MTLLibraryRequestData const&, MTLHashKey, MTLLibraryCache*, bool, objc_object*, void () block_pointer) | MTLLibraryCache::newLibraryData(MTLUINT256_t const&, NSError**, MTLLibraryData* (NSError**) block_pointer)
+      7/7     com.apple.AGXMetal.MemoryPoolDecay
+               7 _dispatch_continuation_pop  (libdispatch.dylib)
+               1 ChromeMain  (Google Chrome Framework)
+               1 ChromeMain  (Google Chrome Framework)
+           hits: -[_MTLCommandBuffer didScheduleWithStartTime:endTime:error:] | MTLDispatchListApply | -[_MTLCommandQueue commandBufferDidComplete:startTime:completionTime:error:] | -[IOGPUMetalCommandQueue device]
+      6/2202  CVDisplayLink
+               2 ChromeMain  (Google Chrome Framework)
+               1 __ulock_wake  (libsystem_kernel.dylib)
+               1 SLSDisplayGetCurrentVBLDelta  (SkyLight)
+           hits: CVDisplayLink::runIOThread() | CVDisplayLink::waitUntil(unsigned long long) | CVCGDisplayLink::getDisplayTimes(unsigned long long*, unsigned long long*, unsigned long long*) | CVCGDisplayLink::updateDisplayTiming() | SLSDisplayGetCurrentVBLDelta | CVDisplayLink::performIO(CVTimeStamp*) | CFRunLoopWakeUp | CVDisplayLink::getCurrentTime(CVTimeStamp*)
+      2/331   CVDisplayLink
+               1 <deduplicated_symbol>  (SkyLight)
+               1 CVDisplayLink::runIOThread()  (CoreVideo)
+           hits: CVDisplayLink::runIOThread() | CVDisplayLink::waitUntil(unsigned long long) | CVCGDisplayLink::getDisplayTimes(unsigned long long*, unsigned long long*, unsigned long long*) | CVCGDisplayLink::updateDisplayTiming() | SLSDisplayGetCurrentVBLDelta
+      2/179   com.apple.MTLCompilerConnectionQueue
+              15 iokit_user_client_trap  (IOKit)
+               1 _platform_memmove  (libsystem_platform.dylib)
+               1 __write_nocancel  (libsystem_kernel.dylib)
+           hits: invocation function for block in MTLCompilerScheduler::createBlockWithData(std::shared_ptr<MTLSchedulerRequest>) | invocation function for block in MTLSchedulerRequest::generateXPCBlock(qos_class_t, int) | MTLXPCCompilerConnection::checkConnectionAlive(unsigned long long) | invocation function for block in MTLCompilerScheduler::buildRequest(unsigned int, std::shared_ptr<MTLCompilerRequest>, bool, objc_object*, void (MTLCompilerError, NSObject<OS_dispatch_data>*, char const*) block_pointer) | invocation function for block in initLibraryContainerWithRequestToArchive(id<MTLDeviceSPI>, MTLLibraryContainer*, MTLLibraryRequestData const&, MTLHashKey, MTLLibraryCache*, bool, objc_object*, void () block_pointer) | MultiLevelCacheBase::addElement(MTLHashKey const&, void const*, unsigned long) | MTLCompilerFSCache::addElement(MTLUINT256_t, void const*, unsigned long) | -[_MTLCommandQueue _submitAvailableCommandBuffers]
+      1/2519  (unnamed)
+               1 _dispatch_workloop_worker_thread  (libdispatch.dylib)
+      1/2343  (unnamed)
+               1 _dispatch_workloop_worker_thread  (libdispatch.dylib)
+
+## Google Chrome Helper (Aperitif) (72682)  threads=15
+      7/2655  Chrome_ChildIOThread
+               1 ChromeMain  (Google Chrome Framework)
+               1 ChromeMain  (Google Chrome Framework)
+               1 ChromeMain  (Google Chrome Framework)
+
+## Google Chrome Helper (Aperitif) (72683)  threads=12
+      1/2657  Chrome_ChildIOThread
+               1 ChromeMain  (Google Chrome Framework)
+
+## Google Chrome Helper (Aperitif Alerts) (72684)  threads=11
+      3/2661  HangWatcher
+               1 ChromeMain  (Google Chrome Framework)
+               1 ChromeMain  (Google Chrome Framework)
+               1 ChromeMain  (Google Chrome Framework)
+
+## Google Chrome Helper (Aperitif Renderer) (72705)  threads=21
+      6/2642  com.apple.main-thread
+               1 ChromeMain  (Google Chrome Framework)
+               1 madvise  (libsystem_kernel.dylib)
+               1 ChromeMain  (Google Chrome Framework)
+
+## Google Chrome Helper (Aperitif Renderer) (72706)  threads=13
+      2/2666  com.apple.main-thread
+               1 ChromeMain  (Google Chrome Framework)
+               1 madvise  (libsystem_kernel.dylib)
+
+## Google Chrome Helper (Aperitif Renderer) (72708)  threads=15
+   2424/2424  com.apple.main-thread
+             499 ChromeMain  (Google Chrome Framework)
+             464 ChromeMain  (Google Chrome Framework)
+             379 mach_absolute_time  (libsystem_kernel.dylib)
+     45/2424  Compositor
+               3 ChromeMain  (Google Chrome Framework)
+               2 ChromeMain  (Google Chrome Framework)
+               2 _kernelrpc_mach_port_deallocate_trap  (libsystem_kernel.dylib)
+      1/2424  HangWatcher
+               1 ChromeMain  (Google Chrome Framework)
+      1/2424  ThreadPoolServiceThread
+               1 ChromeMain  (Google Chrome Framework)
+
+## Google Chrome Helper (Aperitif Renderer) (72711)  threads=14
+      1/2657  Chrome_ChildIOThread
+               1 ChromeMain  (Google Chrome Framework)
+
+## Google Chrome Helper (Aperitif Renderer) (72712)  threads=14
+      1/2663  com.apple.main-thread
+               1 _kernelrpc_mach_port_deallocate_trap  (libsystem_kernel.dylib)
+
+## Google Chrome Helper (Aperitif Renderer) (72713)  threads=15
+      1/2658  com.apple.main-thread
+               1 pthread_mutex_trylock  (libsystem_pthread.dylib)
+
