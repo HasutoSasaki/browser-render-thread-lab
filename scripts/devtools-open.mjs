@@ -6,10 +6,12 @@
 import { readFileSync } from 'node:fs';
 import puppeteer from 'puppeteer-core';
 
+const PAGE = process.env.PAGE ?? 'static';
+
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 const targets = await (await fetch('http://localhost:9333/json')).json();
-const target = targets.find((t) => t.type === 'page' && t.url.includes('static.html'));
-if (!target) throw new Error('static.html のタブが見つかりません');
+const target = targets.find((t) => t.type === 'page' && t.url.includes(`${PAGE}.html`));
+if (!target) throw new Error(`${PAGE}.html のタブが見つかりません`);
 
 const browser = await puppeteer.connect({ browserURL: 'http://localhost:9333' });
 // 前に開いた DevTools のタブが残っていれば閉じる
@@ -54,7 +56,7 @@ async function clickByLabel(label) {
 }
 
 // 保存したトレースを読み込む
-const text = readFileSync('logs/static/trace.json', 'utf8');
+const text = readFileSync(`logs/${PAGE}/trace.json`, 'utf8');
 await page.evaluate(async (text) => {
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const timeline = await import('./panels/timeline/timeline.js');
@@ -121,11 +123,11 @@ async function markStages() {
 const wide = await markStages();
 await wait(1000);
 await page.screenshot({
-  path: 'logs/static/devtools-main.png',
+  path: `logs/${PAGE}/devtools-main.png`,
   clip: { x: 0, y: wide.y - 94, width: Math.round(wide.right + 90), height: 94 + 17 + 22 },
   captureBeyondViewport: false, // true のままだと、canvas に描かれたレーンが写らない
 });
-console.log('wrote logs/static/devtools-main.png');
+console.log(`wrote logs/${PAGE}/devtools-main.png`);
 
 // 2 枚目: 窓の幅を半分にして、ほかのレーンと Event log も入れて撮る。帯の名前は幅が足りず表示されない
 await page.setViewport({ width: 700, height: 640, deviceScaleFactor: 2 });
@@ -139,6 +141,6 @@ await page.mouse.up();
 await page.mouse.move(600, 630); // 行やタブの上にカーソルを残さない
 await markStages();
 await wait(1000);
-await page.screenshot({ path: 'logs/static/devtools-performance.png' });
-console.log('wrote logs/static/devtools-performance.png');
+await page.screenshot({ path: `logs/${PAGE}/devtools-performance.png` });
+console.log(`wrote logs/${PAGE}/devtools-performance.png`);
 await browser.disconnect();

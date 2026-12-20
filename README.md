@@ -39,7 +39,7 @@ talk-2026-12/scripts/sample5.sh chrome n1-3 1   # Chrome・読み込み表示 1 
 | `talk-2026-12/scripts/` | 計測と、記録を関数名に直すスクリプト |
 | `talk-2026-12/logs/` | 発表で使った `sample` の記録 |
 | `talk-2026-12/videos/` | 発表で流した録画 |
-| `index.html`・`static.html`・`scripts/`・`logs/` | 発表の前に行った最初の検証 |
+| `index.html`・`static.html`・`shapes.html`・`scripts/`・`logs/` | 発表の前に行った最初の検証 |
 
 ## ドキュメント
 

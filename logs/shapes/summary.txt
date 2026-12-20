@@ -1,0 +1,20 @@
+## GPU Process / CrGpuMain
+    2  RasterDecoderImpl::DoRasterCHROMIUM  (Raster)
+    6  SkiaOutputSurfaceImplOnGpu::FinishPaintRenderPass  (Draw)
+   32  SkiaOutputSurfaceImplOnGpu::SwapBuffers  (Draw)
+## GPU Process / VizCompositorThread
+   32  STEP_SURFACE_AGGREGATION  (Aggregate)
+   32  DirectRenderer::DrawFrame  (Draw)
+## Renderer / Compositor
+    2  ActivateLayerTree  (Activate)
+    2  STEP_GENERATE_COMPOSITOR_FRAME  (Activate)
+## Renderer / CrRendererMain
+    3  ParseHTML  (Parse)
+    2  UpdateLayoutTree  (Style)
+    1  Layout  (Layout)
+    3  PrePaint  (Pre-paint)
+    2  Paint  (Paint)
+    3  Layerize  (Layerize)
+    3  Commit  (Commit)
+## Renderer / ThreadPoolForegroundWorker
+    2  RasterTask  (Raster)
