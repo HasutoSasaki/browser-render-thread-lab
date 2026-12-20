@@ -1,0 +1,16 @@
+  -232  Renderer / CrRendererMain               ParseHTML
+  -203  Renderer / CrRendererMain               UpdateLayoutTree
+     0  Renderer / CrRendererMain               Layout
+  2429  GPU Process / VizCompositorThread       STEP_SURFACE_AGGREGATION
+  2459  GPU Process / VizCompositorThread       DirectRenderer::DrawFrame
+  2534  GPU Process / CrGpuMain                 SkiaOutputSurfaceImplOnGpu::SwapBuffers
+  4692  Renderer / CrRendererMain               PrePaint
+  4755  Renderer / CrRendererMain               Paint
+  4818  Renderer / CrRendererMain               Layerize
+  4900  Renderer / CrRendererMain               Commit
+  5145  Renderer / ThreadPoolForegroundWorker   RasterTask
+  5246  Renderer / Compositor                   ActivateLayerTree
+  5256  Renderer / Compositor                   STEP_GENERATE_COMPOSITOR_FRAME
+  5585  GPU Process / CrGpuMain                 RasterDecoderImpl::DoRasterCHROMIUM
+ 10645  GPU Process / VizCompositorThread       STEP_SURFACE_AGGREGATION
+ 10703  GPU Process / VizCompositorThread       DirectRenderer::DrawFrame

@@ -4,17 +4,19 @@
 import { mkdirSync } from 'node:fs';
 import puppeteer from 'puppeteer-core';
 
+const PAGE = process.env.PAGE ?? 'static';
+
 const browser = await puppeteer.connect({ browserURL: 'http://localhost:9333' });
 const pages = await browser.pages();
-const page = pages.find((p) => p.url().includes('static.html')) ?? pages[0];
+const page = pages.find((p) => p.url().includes(`${PAGE}.html`)) ?? pages[0];
 await page.bringToFront();
 // 起動後の最初の読み込み直しだけ、Layout から最初の Paint までが 0.1〜0.6 秒空いた。記録の前に 1 回読み込み直しておく
 await page.reload({ waitUntil: 'load' });
 await new Promise((r) => setTimeout(r, 1500));
 
-mkdirSync('logs/static', { recursive: true });
+mkdirSync(`logs/${PAGE}`, { recursive: true });
 await page.tracing.start({
-  path: 'logs/static/trace.json',
+  path: `logs/${PAGE}/trace.json`,
   screenshots: true,
   categories: [
     '-*',
@@ -40,5 +42,5 @@ await page.tracing.start({
 await page.reload({ waitUntil: 'load' });
 await new Promise((r) => setTimeout(r, 1500));
 await page.tracing.stop();
-console.log('wrote logs/static/trace.json');
+console.log(`wrote logs/${PAGE}/trace.json`);
 await browser.disconnect();

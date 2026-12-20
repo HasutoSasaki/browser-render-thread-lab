@@ -2,7 +2,8 @@
 // Chrome のトレースから、レンダリングの各ステージにあたるイベントを「プロセス / スレッド」ごとに数えて出す
 import { readFileSync } from 'node:fs';
 
-const file = process.argv[2] ?? 'logs/static/trace.json';
+const PAGE = process.env.PAGE ?? 'static';
+const file = process.argv[2] ?? `logs/${PAGE}/trace.json`;
 const { traceEvents } = JSON.parse(readFileSync(file, 'utf8'));
 
 // プロセス名・スレッド名はメタデータイベント（ph: "M"）に入っている
@@ -40,7 +41,7 @@ for (const e of traceEvents) {
   const p = procs[e.pid];
   if (!p) continue;
   if (p.name === 'GPU Process') gpuPid = e.pid;
-  if (p.name === 'Renderer' && e.name === 'ParseHTML' && e.args?.beginData?.url?.includes('static.html')) rendererPid = e.pid;
+  if (p.name === 'Renderer' && e.name === 'ParseHTML' && e.args?.beginData?.url?.includes(PAGE + '.html')) rendererPid = e.pid;
 }
 
 // GPU プロセスはブラウザの UI のラスタも実行する。
